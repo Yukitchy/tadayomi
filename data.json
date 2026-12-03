@@ -7,11 +7,12 @@
   "マガポケ"
  ],
  "xSources": [
-  "ゼブラック",
   "チャンピオンクロス",
   "少年ジャンプ＋"
  ],
- "manual": [],
+ "manual": [
+  "ビッコミ"
+ ],
  "items": [
   {
    "title": "アオのハコ",
@@ -642,7 +643,7 @@
    "endDate": "2026-12-10",
    "catch": "ポンコツ魔女の先生はエリート猫⁉",
    "tags": [],
-   "cover": "https://mgpk-cdn.magazinepocket.com/static/titles/1724/title_grid_square_20220303173319d42c36a1b7f6500d2b8c0437c2ce6b5d.png",
+   "cover": "https://mgpk-cdn.magazinepocket.com/static/titles/1724/banner_20220303173319900b2364e07244ece36327645422f62b.png",
    "url": "https://pocket.shonenmagazine.com/title/01724",
    "source": "マガポケ",
    "id": 34
@@ -1240,6 +1241,26 @@
    "id": 66
   },
   {
+   "title": "ラーメン発見伝",
+   "author": "久部緑郎 河合単",
+   "category": "publisher",
+   "store": "ビッコミ",
+   "freeVolumes": 8,
+   "totalVolumes": 26,
+   "allFree": false,
+   "completed": true,
+   "endDate": "2026-12-15",
+   "catch": "ラーメンから学ぶ、食の教養書。ラーメンから学ぶ、ビジネスの教科書。8巻分無料、さらに続きも「待つと無料」で読める。",
+   "tags": [
+    "お仕事",
+    "グルメ"
+   ],
+   "cover": "https://cdn-public.bigcomics.jp/series/2/202305191811406759DE996A3199F54D759E9B7EFD2839FB6.webp",
+   "url": "https://bigcomics.jp/series/44b0d575f3500/1",
+   "source": "manual",
+   "id": 67
+  },
+  {
    "title": "俺様外科医の溺愛包囲網",
    "author": "鈴菜 一宮梨華",
    "category": "store",
@@ -1254,7 +1275,7 @@
    "cover": "https://piccoma.kakaocdn.net/dn/hDIqK/dJMcafWFPzt/l4W8DagDmQLRXoZWwjcVVk/cover_x2",
    "url": "https://piccoma.com/web/product/171461",
    "source": "ピッコマ",
-   "id": 67
+   "id": 68
   },
   {
    "title": "東京卍リベンジャーズ",
@@ -1271,7 +1292,7 @@
    "cover": "https://mgpk-cdn.magazinepocket.com/static/titles/240/banner_20170228113944f9986f0fa8abd2376a98eca06ffa2a61.png",
    "url": "https://pocket.shonenmagazine.com/title/00240",
    "source": "マガポケ",
-   "id": 68
+   "id": 69
   },
   {
    "title": "薫る花は凛と咲く",
@@ -1285,10 +1306,10 @@
    "endDate": "2026-12-15",
    "catch": "凛太郎×薫子の、青春彩る学園物語！",
    "tags": [],
-   "cover": "https://mgpk-cdn.magazinepocket.com/static/titles/1524/title_grid_square_20250509120529edc1bc2bc14da5e09dc72613e49081f6.png",
+   "cover": "https://mgpk-cdn.magazinepocket.com/static/titles/1524/title_grid_wide_20260907113505c3e342b20d2f75bde0beae863e108391.png",
    "url": "https://pocket.shonenmagazine.com/title/01524",
    "source": "マガポケ",
-   "id": 69
+   "id": 70
   },
   {
    "title": "違うクラスの好きな人",
@@ -1309,7 +1330,7 @@
    "xAccount": "championcross",
    "freeEpisodes": 57,
    "source": "X告知",
-   "id": 70
+   "id": 71
   },
   {
    "title": "いつから魔力がないと錯覚していた!?",
@@ -1326,7 +1347,7 @@
    "cover": "https://piccoma.kakaocdn.net/dn/Hb7wS/dJMcajkrPNl/xcpmnmgjqby0nInDhHb6o1/cover_x2",
    "url": "https://piccoma.com/web/product/175111",
    "source": "ピッコマ",
-   "id": 71
+   "id": 72
   },
   {
    "title": "巻き添えで異世界召喚されたおれは、最強騎士団に拾われる",
@@ -1343,7 +1364,7 @@
    "cover": "https://piccoma.kakaocdn.net/dn/jtHkF/dJMcai6HwIj/1broopPNHQHvg8u2KXKWa1/cover_x2",
    "url": "https://piccoma.com/web/product/167524",
    "source": "ピッコマ",
-   "id": 72
+   "id": 73
   },
   {
    "title": "異世界でのおれへの評価がおかしいんだが",
@@ -1360,7 +1381,7 @@
    "cover": "https://piccoma.kakaocdn.net/dn/Dxlti/dJMcaaA0nZv/ngAxuhfqRAPfCWdCjuajl0/cover_x2",
    "url": "https://piccoma.com/web/product/167520",
    "source": "ピッコマ",
-   "id": 73
+   "id": 74
   },
   {
    "title": "転生した脇役平凡な僕は、美形第二王子をヤンデレにしてしまった",
@@ -1377,7 +1398,7 @@
    "cover": "https://piccoma.kakaocdn.net/dn/bdfyiD/dJMcai6HwIR/n8VJDtiS7wK6XsOmZSCz3K/cover_x2",
    "url": "https://piccoma.com/web/product/195206",
    "source": "ピッコマ",
-   "id": 74
+   "id": 75
   },
   {
    "title": "黒妖の花嫁～忌み嫌われた私が冷酷大尉に愛されるまで～",
@@ -1394,26 +1415,6 @@
    "cover": "https://piccoma.kakaocdn.net/dn/zVocx/dJMcafJbS9L/kQF2AkOttDFXrrTn68mfek/cover_x2",
    "url": "https://piccoma.com/web/product/167772",
    "source": "ピッコマ",
-   "id": 75
-  },
-  {
-   "title": "その門番、最強につき~追放された防御力9999の戦士、王都の門番として無双する~",
-   "author": "",
-   "category": "store",
-   "store": "ゼブラック",
-   "freeVolumes": 3,
-   "totalVolumes": null,
-   "allFree": false,
-   "completed": false,
-   "endDate": "2026-12-18",
-   "catch": "",
-   "tags": [],
-   "url": "https://x.com/zebrack_comic/status/2126514698006999146",
-   "cover": "https://pbs.twimg.com/media/HYLl2MbbcAAuzWU.jpg?name=small",
-   "basis": "x",
-   "xPost": "https://x.com/zebrack_comic/status/2126514698006999146",
-   "xAccount": "zebrack_comic",
-   "source": "X告知",
    "id": 76
   },
   {
@@ -1428,7 +1429,7 @@
    "endDate": "2026-12-20",
    "catch": "最強“ガチャ”ファンタジー",
    "tags": [],
-   "cover": "https://mgpk-cdn.magazinepocket.com/static/titles/1379/banner_202104281016334abfb2170c9d73186758bb237eaa4315.png",
+   "cover": "https://mgpk-cdn.magazinepocket.com/static/titles/1379/title_grid_square_20210428101633360aa67d86d3c31ba335de55debb7753.png",
    "url": "https://pocket.shonenmagazine.com/title/01379",
    "source": "マガポケ",
    "id": 77

@@ -1,0 +1,4 @@
+=== 2026-12-03 18:03:09 start
+error: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.
+NG: git pull 失敗

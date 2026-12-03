@@ -1,0 +1,4 @@
+=== 2026-12-03 18:03:49 start
+x_test ok
+ok ['v1.html', 'v2.html', 'v3.html', 'v4.html', 'v5.html', 'index.html', 'board.html']
+PASS: 133

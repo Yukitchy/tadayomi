@@ -1,5 +1,5 @@
 {
- "run": "2026-12-03T07:00:04+09:00",
+ "run": "2026-12-03T18:03:52+09:00",
  "sources": {
   "ebookjapan": {
    "ok": true,
@@ -15,8 +15,11 @@
   },
   "X告知": {
    "ok": true,
-   "count": 12,
-   "failed": {},
+   "count": 11,
+   "failed": {
+    "BOOK_WALKER": "HTTPError: HTTP Error 404: Not Found",
+    "mechacomic": "HTTPError: HTTP Error 404: Not Found"
+   },
    "kept_from_previous": 0,
    "items": [
     [
@@ -84,18 +87,12 @@
      "【推しの子】",
      "x",
      "https://x.com/shonenjump_plus/status/2127689168293630015"
-    ],
-    [
-     "ゼブラック",
-     "その門番、最強につき~追放された防御力9999の戦士、王都の門番として無双する~",
-     "x",
-     "https://x.com/zebrack_comic/status/2126514698006999146"
     ]
    ]
   },
   "manual": {
    "ok": true,
-   "count": 0
+   "count": 1
   }
  },
  "not_covered": {
