@@ -1,0 +1,81 @@
+{
+ "run": "2026-12-04T07:00:13+09:00",
+ "sources": {
+  "ebookjapan": {
+   "ok": true,
+   "count": 29
+  },
+  "ピッコマ": {
+   "ok": true,
+   "count": 40
+  },
+  "マガポケ": {
+   "ok": true,
+   "count": 6
+  },
+  "X告知": {
+   "ok": true,
+   "count": 6,
+   "failed": {
+    "AmazonJP": "ConnectionResetError: [Errno 54] Connection reset by peer",
+    "MangaONE_jp": "HTTPError: HTTP Error 404: Not Found"
+   },
+   "kept_from_previous": 0,
+   "items": [
+    [
+     "チャンピオンクロス",
+     "声がだせない少女は「彼女が優しすぎる」と思っている",
+     "site",
+     "https://x.com/championcross/status/2127689161947725937"
+    ],
+    [
+     "チャンピオンクロス",
+     "https://P.As.",
+     "site",
+     "https://x.com/championcross/status/2127613757673165094"
+    ],
+    [
+     "チャンピオンクロス",
+     "いつか死ぬなら絵を売ってから",
+     "site",
+     "https://x.com/championcross/status/2127606267673723347"
+    ],
+    [
+     "チャンピオンクロス",
+     "違うクラスの好きな人",
+     "site",
+     "https://x.com/championcross/status/2127598643733487824"
+    ],
+    [
+     "チャンピオンクロス",
+     "海が走るエンドロール",
+     "site",
+     "https://x.com/championcross/status/2127583469496848499"
+    ],
+    [
+     "コミックDAYS",
+     "寄生獣",
+     "x",
+     "https://x.com/comicdays_team/status/2128504547740196995"
+    ]
+   ]
+  },
+  "manual": {
+   "ok": true,
+   "count": 1
+  }
+ },
+ "not_covered": {
+  "Kindle": "amazon.co.jp は自動取得に対しロボット確認ページ（1.4KB）を返す。公式APIはアソシエイト審査が前提",
+  "BOOK☆WALKER": "/free/ に作品は並ぶが終了日がHTMLに無い。キャンペーン一覧URLは404",
+  "コミックシーモア": "/freecontents/ のHTMLに終了日が無い（作品ごとの期限は取得できず）",
+  "LINEマンガ": "ページ本体がJavaScriptで描画され、HTMLにキャンペーン期限が無い",
+  "少年ジャンプ＋": "トップ・作品ページに無料期間の構造化された記載が無い。完結記念などは manual.json で手動追加",
+  "ヤンマガWeb": "トップに巻無料の告知はあるが終了日の記載が無い",
+  "サンデーうぇぶり": "トップに期間限定無料の告知が無い（取得時点）",
+  "ヤンチャンWeb": "ynjn.jp / yanchan.jp が接続を返さない（取得時点）"
+ },
+ "total": 80,
+ "allFree": 0,
+ "written": true
+}
