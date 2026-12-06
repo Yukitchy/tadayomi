@@ -1,0 +1,142 @@
+{
+ "run": "2026-12-07T07:00:05+09:00",
+ "sources": {
+  "ebookjapan": {
+   "ok": true,
+   "count": 28
+  },
+  "ピッコマ": {
+   "ok": true,
+   "count": 40
+  },
+  "マガポケ": {
+   "ok": true,
+   "count": 8
+  },
+  "X告知": {
+   "ok": true,
+   "count": 14,
+   "failed": {
+    "shonenjump_plus": "HTTPError: HTTP Error 404: Not Found",
+    "comic_cmoa": "HTTPError: HTTP Error 404: Not Found",
+    "AmazonJP": "HTTPError: HTTP Error 404: Not Found"
+   },
+   "kept_from_previous": 2,
+   "items": [
+    [
+     "チャンピオンクロス",
+     "きみは四葉のクローバー",
+     "site",
+     "https://x.com/championcross/status/2128866929033249000"
+    ],
+    [
+     "チャンピオンクロス",
+     "声がだせない少女は「彼女が優しすぎる」と思っている",
+     "site",
+     "https://x.com/championcross/status/2128780325547294992"
+    ],
+    [
+     "チャンピオンクロス",
+     "刀剣乱舞 あうとどあ異聞 刀剣野営",
+     "site",
+     "https://x.com/championcross/status/2128753784847224910"
+    ],
+    [
+     "チャンピオンクロス",
+     "選手の交代をお知らせいたします",
+     "site",
+     "https://x.com/championcross/status/2128746324652650506"
+    ],
+    [
+     "チャンピオンクロス",
+     "弱虫ペダル",
+     "site",
+     "https://x.com/championcross/status/2128738793633001724"
+    ],
+    [
+     "チャンピオンクロス",
+     "カンピオーニ",
+     "site",
+     "https://x.com/championcross/status/2128731169776636250"
+    ],
+    [
+     "チャンピオンクロス",
+     "BREAK BACK",
+     "site",
+     "https://x.com/championcross/status/2128723724199231674"
+    ],
+    [
+     "チャンピオンクロス",
+     "閻魔の教室",
+     "site",
+     "https://x.com/championcross/status/2128716181297139736"
+    ],
+    [
+     "チャンピオンクロス",
+     "辺境警備 前史~銀のイリュージオ~",
+     "site",
+     "https://x.com/championcross/status/2128708431309595012"
+    ],
+    [
+     "チャンピオンクロス",
+     "ケルン市警オド",
+     "site",
+     "https://x.com/championcross/status/2128701076211732900"
+    ],
+    [
+     "チャンピオンクロス",
+     "ガールズ×ヴァンパイア",
+     "site",
+     "https://x.com/championcross/status/2128693602956280195"
+    ],
+    [
+     "チャンピオンクロス",
+     "キミに恋する三姉妹",
+     "site",
+     "https://x.com/championcross/status/2128685813563117800"
+    ],
+    [
+     "チャンピオンクロス",
+     "海が走るエンドロール",
+     "site",
+     "https://x.com/championcross/status/2128685794470641813"
+    ],
+    [
+     "チャンピオンクロス",
+     "エロイカより愛をこめて",
+     "site",
+     "https://x.com/championcross/status/2128670625937960983"
+    ],
+    [
+     "少年ジャンプ＋",
+     "終わりのセラフ",
+     "x",
+     "https://x.com/shonenjump_plus/status/2128814072150048840"
+    ],
+    [
+     "少年ジャンプ＋",
+     "魔男のイチ",
+     "x",
+     "https://x.com/shonenjump_plus/status/2128814076000178381"
+    ]
+   ]
+  },
+  "manual": {
+   "ok": true,
+   "count": 1
+  }
+ },
+ "not_covered": {
+  "Kindle": "amazon.co.jp は自動取得に対しロボット確認ページ（1.4KB）を返す。公式APIはアソシエイト審査が前提",
+  "BOOK☆WALKER": "/free/ に作品は並ぶが終了日がHTMLに無い。キャンペーン一覧URLは404",
+  "コミックシーモア": "/freecontents/ のHTMLに終了日が無い（作品ごとの期限は取得できず）",
+  "LINEマンガ": "ページ本体がJavaScriptで描画され、HTMLにキャンペーン期限が無い",
+  "少年ジャンプ＋": "トップ・作品ページに無料期間の構造化された記載が無い。完結記念などは manual.json で手動追加",
+  "ヤンマガWeb": "トップに巻無料の告知はあるが終了日の記載が無い",
+  "サンデーうぇぶり": "トップに期間限定無料の告知が無い（取得時点）",
+  "ヤンチャンWeb": "ynjn.jp / yanchan.jp が接続を返さない（取得時点）"
+ },
+ "total": 92,
+ "allFree": 0,
+ "written": true
+}
