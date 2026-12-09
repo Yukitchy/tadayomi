@@ -1,0 +1,119 @@
+{
+ "run": "2026-12-10T07:00:05+09:00",
+ "sources": {
+  "ebookjapan": {
+   "ok": true,
+   "count": 27
+  },
+  "ピッコマ": {
+   "ok": true,
+   "count": 40
+  },
+  "マガポケ": {
+   "ok": true,
+   "count": 7
+  },
+  "X告知": {
+   "ok": true,
+   "count": 2,
+   "failed": {
+    "championcross": "HTTPError: HTTP Error 404: Not Found",
+    "BOOK_WALKER": "HTTPError: HTTP Error 404: Not Found",
+    "zebrack_comic": "HTTPError: HTTP Error 404: Not Found",
+    "mechacomic": "HTTPError: HTTP Error 404: Not Found"
+   },
+   "kept_from_previous": 10,
+   "items": [
+    [
+     "少年ジャンプ＋",
+     "こわいやさん",
+     "x",
+     "https://x.com/shonenjump_plus/status/2129893703703560198"
+    ],
+    [
+     "少年ジャンプ＋",
+     "いちご100%",
+     "x",
+     "https://x.com/shonenjump_plus/status/2129893690705617238"
+    ],
+    [
+     "チャンピオンクロス",
+     "エロイカより愛をこめて",
+     "site",
+     "https://x.com/championcross/status/2129773015785202000"
+    ],
+    [
+     "チャンピオンクロス",
+     "6年生としたいこと",
+     "site",
+     "https://x.com/championcross/status/2130218525616722250"
+    ],
+    [
+     "チャンピオンクロス",
+     "BEAST COMPLEX",
+     "site",
+     "https://x.com/championcross/status/2130143046662607100"
+    ],
+    [
+     "チャンピオンクロス",
+     "かわいい後輩に言わされたい",
+     "site",
+     "https://x.com/championcross/status/2130225955788452051"
+    ],
+    [
+     "チャンピオンクロス",
+     "ウシミツガオ",
+     "site",
+     "https://x.com/championcross/status/2130158130071736365"
+    ],
+    [
+     "チャンピオンクロス",
+     "シリアルキラーランド",
+     "site",
+     "https://x.com/championcross/status/2130188296785436954"
+    ],
+    [
+     "チャンピオンクロス",
+     "タイカの理性",
+     "site",
+     "https://x.com/championcross/status/2130150457972543838"
+    ],
+    [
+     "チャンピオンクロス",
+     "呪解",
+     "site",
+     "https://x.com/championcross/status/2130173053795446976"
+    ],
+    [
+     "チャンピオンクロス",
+     "火喰鳥 羽州ぼろ鳶組",
+     "site",
+     "https://x.com/championcross/status/2130182050690785285"
+    ],
+    [
+     "チャンピオンクロス",
+     "私たちはカケちがっている",
+     "site",
+     "https://x.com/championcross/status/2130233610212892785"
+    ]
+   ]
+  },
+  "manual": {
+   "ok": true,
+   "count": 1
+  }
+ },
+ "not_covered": {
+  "Kindle": "amazon.co.jp は自動取得に対しロボット確認ページ（1.4KB）を返す。公式APIはアソシエイト審査が前提",
+  "BOOK☆WALKER": "/free/ に作品は並ぶが終了日がHTMLに無い。キャンペーン一覧URLは404",
+  "コミックシーモア": "/freecontents/ のHTMLに終了日が無い（作品ごとの期限は取得できず）",
+  "LINEマンガ": "ページ本体がJavaScriptで描画され、HTMLにキャンペーン期限が無い",
+  "少年ジャンプ＋": "トップ・作品ページに無料期間の構造化された記載が無い。完結記念などは manual.json で手動追加",
+  "ヤンマガWeb": "トップに巻無料の告知はあるが終了日の記載が無い",
+  "サンデーうぇぶり": "トップに期間限定無料の告知が無い（取得時点）",
+  "ヤンチャンWeb": "ynjn.jp / yanchan.jp が接続を返さない（取得時点）"
+ },
+ "total": 84,
+ "allFree": 0,
+ "written": true
+}

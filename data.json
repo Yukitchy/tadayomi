@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "sample": false,
  "sources": [
   "ebookjapan",
@@ -14,23 +14,6 @@
   "ビッコミ"
  ],
  "items": [
-  {
-   "title": "出来損ない令嬢に転生したギャルが見返すために努力した結果、溺愛されてますけど何か文句ある？",
-   "author": "ユーキ棗 やきいもほくほく",
-   "category": "store",
-   "store": "ピッコマ",
-   "freeVolumes": 1,
-   "totalVolumes": 3,
-   "allFree": false,
-   "completed": false,
-   "endDate": "2026-12-10",
-   "catch": "現代日本の女子高校生、いわゆる「ギャル」として生きて来たキララは、ある日突然異世界の「出来損ない令嬢」チェルシーになって",
-   "tags": [],
-   "cover": "https://piccoma.kakaocdn.net/dn/1OpJw/dJMb9925qPp/DJCJRBkQari41605zJEl30/cover_x2",
-   "url": "https://piccoma.com/web/product/189608",
-   "source": "ピッコマ",
-   "id": 1
-  },
   {
    "title": "病弱な? 傷物令嬢の秘密の結婚～あなたを幸せにするために～",
    "author": "高嶋サキ",
@@ -49,7 +32,7 @@
    "cover": "https://cache2-ebookjapan.akamaized.net/contents/thumb/s/I7100541823961.jpg?1792483853000",
    "url": "https://ebookjapan.yahoo.co.jp/stories/163348/",
    "source": "ebookjapan",
-   "id": 2
+   "id": 1
   },
   {
    "title": "私を追放したことを後悔してもらおう　父上は領地発展が私のポーションのお陰と知らないらしい",
@@ -69,7 +52,7 @@
    "cover": "https://cache2-ebookjapan.akamaized.net/contents/thumb/s/R7100547922761.jpg?1795683725000",
    "url": "https://ebookjapan.yahoo.co.jp/stories/154115/",
    "source": "ebookjapan",
-   "id": 3
+   "id": 2
   },
   {
    "title": "転生したら捨てられたが、拾われて楽しく生きています。",
@@ -86,7 +69,7 @@
    "cover": "https://piccoma.kakaocdn.net/dn/Fk76q/dJMcaaHNw0U/cGkHDSiKo52IKC0VcuiQk0/cover_x2",
    "url": "https://piccoma.com/web/product/166358",
    "source": "ピッコマ",
-   "id": 4
+   "id": 3
   },
   {
    "title": "生産スキルがカンストしてS級レアアイテムも作れるけど冒険者アパートの管理人をしています",
@@ -106,7 +89,7 @@
    "cover": "https://cache2-ebookjapan.akamaized.net/contents/thumb/s/W7100532824261.jpg?1790241625000",
    "url": "https://ebookjapan.yahoo.co.jp/stories/150398/",
    "source": "ebookjapan",
-   "id": 5
+   "id": 4
   },
   {
    "title": "貴族次男の成り上がり～魔法を極めて世界最強になった転生者～",
@@ -126,7 +109,58 @@
    "cover": "https://cache2-ebookjapan.akamaized.net/contents/thumb/s/F2100473879361.jpg?1766655630000",
    "url": "https://ebookjapan.yahoo.co.jp/stories/105985/",
    "source": "ebookjapan",
+   "id": 5
+  },
+  {
+   "title": "だぶるぷれい",
+   "author": "ムラタコウジ",
+   "category": "store",
+   "store": "ピッコマ",
+   "freeVolumes": 2,
+   "totalVolumes": 8,
+   "allFree": false,
+   "completed": false,
+   "endDate": "2026-12-12",
+   "catch": "【誰もが恋焦がれる青春。真に隣の、二人遊戯（だぶるぷれい）】\n\n高校二年生・広井玉緒は元野球部員。\n蝉時雨の降り注ぐ、あ",
+   "tags": [],
+   "cover": "https://piccoma.kakaocdn.net/dn/cYQD6s/dJMcahz3BiW/KZ0uORJUUCVnG1XgiTKzl1/cover_x2",
+   "url": "https://piccoma.com/web/product/55596",
+   "source": "ピッコマ",
    "id": 6
+  },
+  {
+   "title": "ノミの心臓のおっさん、竜の心臓を手に入れる。",
+   "author": "９太郎 Zoo COMIC ROOM",
+   "category": "store",
+   "store": "ピッコマ",
+   "freeVolumes": 3,
+   "totalVolumes": 9,
+   "allFree": false,
+   "completed": false,
+   "endDate": "2026-12-12",
+   "catch": "誰もが一度は憧れる竜騎士を目指す男、リーザス・モートン30歳。自他共に認める実力を持ちながら、極度のアガリ症で昇級試験に",
+   "tags": [],
+   "cover": "https://piccoma.kakaocdn.net/dn/n9u8h/dJMcafn11qF/6k6OtlJz3Ozs1Cu1jpF9k0/cover_x2",
+   "url": "https://piccoma.com/web/product/186951",
+   "source": "ピッコマ",
+   "id": 7
+  },
+  {
+   "title": "ROPPEN－六篇－",
+   "author": "宮下暁",
+   "category": "store",
+   "store": "ピッコマ",
+   "freeVolumes": 4,
+   "totalVolumes": 13,
+   "allFree": false,
+   "completed": false,
+   "endDate": "2026-12-13",
+   "catch": "最凶の殺し屋六人による殺し合いバトル！舞台は山口県西部に位置する”独裁国家”・六篇法国。そこで、国のトップの座をかけた「",
+   "tags": [],
+   "cover": "https://piccoma.kakaocdn.net/dn/cSqyyL/dJMcaiTmblJ/wcsGYbJl5kM3EKnm1LL5s0/cover_x2",
+   "url": "https://piccoma.com/web/product/135496",
+   "source": "ピッコマ",
+   "id": 8
   },
   {
    "title": "フールナイト",
@@ -143,7 +177,27 @@
    "cover": "https://piccoma.kakaocdn.net/dn/dEyH9I/dJMcacFF7KU/5L0Q0GN1RvsdK8rfdHMId0/cover_x2",
    "url": "https://piccoma.com/web/product/60494",
    "source": "ピッコマ",
-   "id": 7
+   "id": 9
+  },
+  {
+   "title": "元聖女ヒロインの私、続編ではモブなのに全ステータス（好感度を含む）がカンストしているんですが",
+   "author": "琴子",
+   "category": "store",
+   "store": "ebookjapan",
+   "freeVolumes": 0,
+   "totalVolumes": null,
+   "freeEpisodes": 11,
+   "allFree": false,
+   "completed": false,
+   "endDate": "2026-12-13",
+   "catch": "【無料試し読みあり ebookjapan】【完結済】元聖女ヒロインの私、続編ではモブなのに全ステータス（好感度を含む）が",
+   "tags": [
+    "少女マンガ"
+   ],
+   "cover": "https://cache2-ebookjapan.akamaized.net/contents/thumb/s/C3100411184261.jpg?1786502454000",
+   "url": "https://ebookjapan.yahoo.co.jp/stories/161374/",
+   "source": "ebookjapan",
+   "id": 10
   },
   {
    "title": "復讐の未亡人",
@@ -163,7 +217,7 @@
    "cover": "https://cache2-ebookjapan.akamaized.net/contents/thumb/s/H2100552077961.jpg?1795768297000",
    "url": "https://ebookjapan.yahoo.co.jp/stories/143485/",
    "source": "ebookjapan",
-   "id": 8
+   "id": 11
   },
   {
    "title": "未プレイの乙女ゲームに転生した平凡令嬢は聖なる刺繍の糸を刺す",
@@ -183,7 +237,24 @@
    "cover": "https://cache2-ebookjapan.akamaized.net/contents/thumb/s/M3100492784661.jpg?1786502454000",
    "url": "https://ebookjapan.yahoo.co.jp/stories/160145/",
    "source": "ebookjapan",
-   "id": 9
+   "id": 12
+  },
+  {
+   "title": "殺人鬼×転生～殺人鬼の転生先はシンママでした～",
+   "author": "鳴沢きお",
+   "category": "store",
+   "store": "ピッコマ",
+   "freeVolumes": 7,
+   "totalVolumes": 82,
+   "allFree": false,
+   "completed": false,
+   "endDate": "2026-12-13",
+   "catch": "稀代の殺人鬼と呼ばれたオリビア・テイラー。その罪により捕らえられ処刑されたのだが、目が覚めると見知らぬ世界に転生していた",
+   "tags": [],
+   "cover": "https://piccoma.kakaocdn.net/dn/b1PiLH/dJMcahGJwxH/kU4z4YAiVcHbjVrsPc3Js1/cover_x2",
+   "url": "https://piccoma.com/web/product/118984",
+   "source": "ピッコマ",
+   "id": 13
   },
   {
    "title": "きみは四葉のクローバー",
@@ -200,7 +271,7 @@
    "cover": "https://piccoma.kakaocdn.net/dn/Qz1cn/dJMcaa13png/UmvXShGXfluIBtK4avr4y1/cover_x2",
    "url": "https://piccoma.com/web/product/175617",
    "source": "ピッコマ",
-   "id": 10
+   "id": 14
   },
   {
    "title": "サイコ×パスト　猟奇殺人潜入捜査",
@@ -220,7 +291,7 @@
    "cover": "https://cache2-ebookjapan.akamaized.net/contents/thumb/s/S7100537625161.jpg?1791274837000",
    "url": "https://ebookjapan.yahoo.co.jp/stories/116647/",
    "source": "ebookjapan",
-   "id": 11
+   "id": 15
   },
   {
    "title": "ハズレ枠ので最強になった俺がすべてを蹂躙するまで",
@@ -237,24 +308,27 @@
    "cover": "https://piccoma.kakaocdn.net/dn/bVaOhC/dJMcagVylZo/wqaj7Zs3lleit3r4VUTZv0/cover_x2",
    "url": "https://piccoma.com/web/product/15786",
    "source": "ピッコマ",
-   "id": 12
+   "id": 16
   },
   {
-   "title": "悪の令嬢と十二の瞳　～最強従者たちと伝説の悪女、人生二度目の華麗なる無双録～",
-   "author": "佐和井ムギ 駄犬 saino",
+   "title": "悪役令嬢グロリア・フォン・コードウェルの断罪と復讐@COMIC",
+   "author": "たなこ",
    "category": "store",
-   "store": "ピッコマ",
-   "freeVolumes": 1,
-   "totalVolumes": 3,
+   "store": "ebookjapan",
+   "freeVolumes": 0,
+   "totalVolumes": null,
+   "freeEpisodes": 11,
    "allFree": false,
    "completed": false,
    "endDate": "2026-12-14",
-   "catch": "断罪された公爵令嬢セリーナは、死の淵で深く反省する――\r\n「わたしに足りなかったのは有能な味方だった……」と。\r\n\r\n服",
-   "tags": [],
-   "cover": "https://piccoma.kakaocdn.net/dn/QfrAO/dJMb99WmpLa/o925RR17QCAAGjzb7Nn421/cover_x2",
-   "url": "https://piccoma.com/web/product/195809",
-   "source": "ピッコマ",
-   "id": 13
+   "catch": "【無料試し読みあり ebookjapan】【最新刊】悪役令嬢グロリア・フォン・コードウェルの断罪と復讐@COMIC。無料",
+   "tags": [
+    "女性マンガ"
+   ],
+   "cover": "https://cache2-ebookjapan.akamaized.net/contents/thumb/s/S9100550642661.jpg?1796028858000",
+   "url": "https://ebookjapan.yahoo.co.jp/stories/159191/",
+   "source": "ebookjapan",
+   "id": 17
   },
   {
    "title": "ブルーロック",
@@ -271,7 +345,7 @@
    "cover": "https://mgpk-cdn.magazinepocket.com/static/titles/617/banner_20220617144245f3c5198e4ff483f292a64905936c438b.png",
    "url": "https://pocket.shonenmagazine.com/title/00617",
    "source": "マガポケ",
-   "id": 14
+   "id": 18
   },
   {
    "title": "ラーメン発見伝",
@@ -291,7 +365,7 @@
    "cover": "https://cdn-public.bigcomics.jp/series/2/202305191811406759DE996A3199F54D759E9B7EFD2839FB6.webp",
    "url": "https://bigcomics.jp/series/44b0d575f3500/1",
    "source": "manual",
-   "id": 15
+   "id": 19
   },
   {
    "title": "上伊那ぼたん、酔へる姿は百合の花",
@@ -311,7 +385,7 @@
    "cover": "https://cache2-ebookjapan.akamaized.net/contents/thumb/s/I0100505359961.jpg?1780566423000",
    "url": "https://ebookjapan.yahoo.co.jp/stories/146024/",
    "source": "ebookjapan",
-   "id": 16
+   "id": 20
   },
   {
    "title": "東京卍リベンジャーズ",
@@ -328,61 +402,7 @@
    "cover": "https://mgpk-cdn.magazinepocket.com/static/titles/240/banner_20170228113944f9986f0fa8abd2376a98eca06ffa2a61.png",
    "url": "https://pocket.shonenmagazine.com/title/00240",
    "source": "マガポケ",
-   "id": 17
-  },
-  {
-   "title": "薫る花は凛と咲く",
-   "author": "三香見サカ",
-   "category": "publisher",
-   "store": "マガポケ",
-   "freeVolumes": 2,
-   "totalVolumes": null,
-   "allFree": false,
-   "completed": false,
-   "endDate": "2026-12-15",
-   "catch": "凛太郎×薫子の、青春彩る学園物語！",
-   "tags": [],
-   "cover": "https://mgpk-cdn.magazinepocket.com/static/titles/1524/banner_20250509120529de31aacf66595b54b4d487f43e903222.png",
-   "url": "https://pocket.shonenmagazine.com/title/01524",
-   "source": "マガポケ",
-   "id": 18
-  },
-  {
-   "title": "いつから魔力がないと錯覚していた!?",
-   "author": "黒川レイジ 犬丸まお",
-   "category": "store",
-   "store": "ピッコマ",
-   "freeVolumes": 1,
-   "totalVolumes": 4,
-   "allFree": false,
-   "completed": false,
-   "endDate": "2026-12-16",
-   "catch": "【魔力なし】として生まれ、家族に冷遇されてきたサフィラス。貴族学院に通い始めたある日、クズ婚約者に無理やり襲われそうにな",
-   "tags": [],
-   "cover": "https://piccoma.kakaocdn.net/dn/Hb7wS/dJMcajkrPNl/xcpmnmgjqby0nInDhHb6o1/cover_x2",
-   "url": "https://piccoma.com/web/product/175111",
-   "source": "ピッコマ",
-   "id": 19
-  },
-  {
-   "title": "身代わり令嬢を救ったのは冷酷無慈悲な氷の王子の愛でした【単行本版】",
-   "author": "黒川くさび",
-   "category": "store",
-   "store": "ebookjapan",
-   "freeVolumes": 0,
-   "totalVolumes": null,
-   "freeEpisodes": 15,
-   "allFree": false,
-   "completed": false,
-   "endDate": "2026-12-16",
-   "catch": "【無料試し読みあり ebookjapan】【最新刊】身代わり令嬢を救ったのは冷酷無慈悲な氷の王子の愛でした【単行本版】。",
-   "tags": [
-    "少女マンガ"
-   ],
-   "cover": "https://cache2-ebookjapan.akamaized.net/contents/thumb/s/E1100523161661.jpg?1786696515000",
-   "url": "https://ebookjapan.yahoo.co.jp/stories/149224/",
-   "source": "ebookjapan",
-   "id": 20
+   "id": 21
   },
   {
    "title": "高嶺の華は乱れ咲き",
@@ -402,7 +422,7 @@
    "cover": "https://cache2-ebookjapan.akamaized.net/contents/thumb/s/D3100541287661.jpg?1792400183000",
    "url": "https://ebookjapan.yahoo.co.jp/stories/122234/",
    "source": "ebookjapan",
-   "id": 21
+   "id": 22
   },
   {
    "title": "アオのハコ",
@@ -419,24 +439,44 @@
    "cover": "https://piccoma.kakaocdn.net/dn/cs0Dq2/dJMcaagLvJC/C0ZKObq9Y0KrMbx8ThTSYK/cover_x2",
    "url": "https://piccoma.com/web/product/69790",
    "source": "ピッコマ",
-   "id": 22
+   "id": 23
   },
   {
-   "title": "婚約破棄をした令嬢は我慢を止めました",
-   "author": "鮎村幸樹 棗 萩原凛",
+   "title": "サマータイムレンダ",
+   "author": "田中靖規",
    "category": "store",
    "store": "ピッコマ",
-   "freeVolumes": 1,
-   "totalVolumes": 8,
+   "freeVolumes": 2,
+   "totalVolumes": 13,
+   "allFree": false,
+   "completed": true,
+   "endDate": "2026-12-17",
+   "catch": "【デジタル版限定！「少年ジャンプ＋」掲載時のカラーページを完全収録!!】幼馴染の潮が死んだ――。その報せを聞き、故郷の和",
+   "tags": [],
+   "cover": "https://piccoma.kakaocdn.net/dn/VGd0o/dJMcabNAaqW/fVIW2JDDr0NMIsk8grm0kK/cover_x2",
+   "url": "https://piccoma.com/web/product/4468",
+   "source": "ピッコマ",
+   "id": 24
+  },
+  {
+   "title": "妻よ、僕の恋人になってくれませんか？",
+   "author": "mamaya",
+   "category": "store",
+   "store": "ebookjapan",
+   "freeVolumes": 0,
+   "totalVolumes": null,
+   "freeEpisodes": 12,
    "allFree": false,
    "completed": false,
    "endDate": "2026-12-17",
-   "catch": "婚約者となった王太子が愛したのは妖精のように可憐で愛らしい妹だった。――死んだはずと思っていたのに、何故か王太子と婚約し",
-   "tags": [],
-   "cover": "https://piccoma.kakaocdn.net/dn/bVKzKP/dJMcaiZUb6w/pnKuGlXBDmuCmoMzjZBsgk/cover_x2",
-   "url": "https://piccoma.com/web/product/104439",
-   "source": "ピッコマ",
-   "id": 23
+   "catch": "【無料試し読みあり ebookjapan】【12話無料】妻よ、僕の恋人になってくれませんか？。無料本・試し読みあり！「愛",
+   "tags": [
+    "青年マンガ"
+   ],
+   "cover": "https://prod-contents-story-banner.akamaized.net/contents/story/thumb/162211_s.jpg?1782376848000",
+   "url": "https://ebookjapan.yahoo.co.jp/stories/162211/",
+   "source": "ebookjapan",
+   "id": 25
   },
   {
    "title": "推しは殿下じゃございません…!!～悪役令嬢、甘攻め溺愛ルートに突入しました!?～",
@@ -453,7 +493,24 @@
    "cover": "https://piccoma.kakaocdn.net/dn/GVGz3/dJMcag8WtpC/UgZBblHtEYxJPT7Bcjais0/cover_x2",
    "url": "https://piccoma.com/web/product/196226",
    "source": "ピッコマ",
-   "id": 24
+   "id": 26
+  },
+  {
+   "title": "政略結婚なのにどうして執着するのですか？",
+   "author": "jajak TTM Night Cat Mary DD",
+   "category": "store",
+   "store": "ピッコマ",
+   "freeVolumes": 1,
+   "totalVolumes": 5,
+   "allFree": false,
+   "completed": false,
+   "endDate": "2026-12-17",
+   "catch": "「俺の妻として認められるなどとは夢にも思わない方がいい。俺がバラジットの娘に跡継ぎを産ませることは永遠にない。」\r\n\r\n",
+   "tags": [],
+   "cover": "https://piccoma.kakaocdn.net/dn/bddtPX/dJMcaamdtd0/FW7K83a9JDmJTXRBcg1jB0/cover_x2",
+   "url": "https://piccoma.com/web/product/150571",
+   "source": "ピッコマ",
+   "id": 27
   },
   {
    "title": "病弱最強魔女～前世は孤独だったので堅物公爵様と幸せ人生計画始めます～",
@@ -473,24 +530,7 @@
    "cover": "https://cache2-ebookjapan.akamaized.net/contents/thumb/s/E1100551769861.jpg?1796287278000",
    "url": "https://ebookjapan.yahoo.co.jp/stories/164330/",
    "source": "ebookjapan",
-   "id": 25
-  },
-  {
-   "title": "領地を立て直したい嫌われ者のお色気令嬢は成り上がり貴族に溺愛される（コミック）",
-   "author": "七都サマコ 玉川玉子 駒田ハチ",
-   "category": "store",
-   "store": "ピッコマ",
-   "freeVolumes": 1,
-   "totalVolumes": 2,
-   "allFree": false,
-   "completed": false,
-   "endDate": "2026-12-17",
-   "catch": "※電子版特典に七都サマコ先生の描き下ろしイラストが特別付録します。\r\n\r\n困窮する実家の領地を立て直すため、優秀な夫を見",
-   "tags": [],
-   "cover": "https://piccoma.kakaocdn.net/dn/BPirA/dJMcaagLvKi/x9zdKEGCEeddjEzkSbgYzK/cover_x2",
-   "url": "https://piccoma.com/web/product/211162",
-   "source": "ピッコマ",
-   "id": 26
+   "id": 28
   },
   {
    "title": "はじめの一歩",
@@ -507,7 +547,7 @@
    "cover": "https://mgpk-cdn.magazinepocket.com/static/titles/1291/banner_2021062513420211880bb18c598f4ea764213e3214d2fd.png",
    "url": "https://pocket.shonenmagazine.com/title/01291",
    "source": "マガポケ",
-   "id": 27
+   "id": 29
   },
   {
    "title": "エロイカより愛をこめて",
@@ -528,7 +568,7 @@
    "xAccount": "championcross",
    "freeEpisodes": 367,
    "source": "X告知",
-   "id": 28
+   "id": 30
   },
   {
    "title": "いちご100%",
@@ -548,7 +588,7 @@
    "xPost": "https://x.com/shonenjump_plus/status/2129893690705617238",
    "xAccount": "shonenjump_plus",
    "source": "X告知",
-   "id": 29
+   "id": 31
   },
   {
    "title": "こわいやさん",
@@ -568,7 +608,7 @@
    "xPost": "https://x.com/shonenjump_plus/status/2129893703703560198",
    "xAccount": "shonenjump_plus",
    "source": "X告知",
-   "id": 30
+   "id": 32
   },
   {
    "title": "信じていた仲間達にダンジョン奥地で殺されかけたがギフト『無限ガチャ』でレベル9999の仲間達を手に入れて元パーティーメンバーと世界に復讐＆『ざまぁ！』します！",
@@ -585,7 +625,7 @@
    "cover": "https://mgpk-cdn.magazinepocket.com/static/titles/1379/title_grid_square_20210428101633360aa67d86d3c31ba335de55debb7753.png",
    "url": "https://pocket.shonenmagazine.com/title/01379",
    "source": "マガポケ",
-   "id": 31
+   "id": 33
   },
   {
    "title": "大正學生愛妻家",
@@ -605,24 +645,7 @@
    "cover": "https://cache2-ebookjapan.akamaized.net/contents/thumb/s/L6100547311161.jpg?1795076995000",
    "url": "https://ebookjapan.yahoo.co.jp/stories/150826/",
    "source": "ebookjapan",
-   "id": 32
-  },
-  {
-   "title": "常識知らずの最強魔導師",
-   "author": "進行諸島 蒼月浩二 すかいふぁーむ 妹尾拓実 peep",
-   "category": "store",
-   "store": "ピッコマ",
-   "freeVolumes": 2,
-   "totalVolumes": 6,
-   "allFree": false,
-   "completed": false,
-   "endDate": "2026-12-20",
-   "catch": "『迷宮』と呼ばれる魔物の巣窟がある世界。山奥の迷宮で一人過ごしてきたルークは、両親が残してくれた魔導書で魔法を独学した。",
-   "tags": [],
-   "cover": "https://piccoma.kakaocdn.net/dn/btvdXD/dJMcah75wrF/PwxW2aAujCoiDnqSEHIelk/cover_x2",
-   "url": "https://piccoma.com/web/product/157655",
-   "source": "ピッコマ",
-   "id": 33
+   "id": 34
   },
   {
    "title": "転生したら第七王子だったので、気ままに魔術を極めます",
@@ -639,23 +662,6 @@
    "cover": "https://mgpk-cdn.magazinepocket.com/static/titles/1153/banner_2020120816364007a49ec9534627412c329c9189365409.png",
    "url": "https://pocket.shonenmagazine.com/title/01153",
    "source": "マガポケ",
-   "id": 34
-  },
-  {
-   "title": "BREAK BACK",
-   "author": "KASA",
-   "category": "store",
-   "store": "ピッコマ",
-   "freeVolumes": 5,
-   "totalVolumes": 26,
-   "allFree": false,
-   "completed": false,
-   "endDate": "2026-12-21",
-   "catch": "ケガで挫折し、1億円の借金を背負ってしまった元世界ランキング7位の女子テニスプロ・上條紗季!!　無名の高校を率いて高校テ",
-   "tags": [],
-   "cover": "https://piccoma.kakaocdn.net/dn/rnCjI/dJMcaiFTzGc/GR0XypW4rn7PKC2ICnrH41/cover_x2",
-   "url": "https://piccoma.com/web/product/3937",
-   "source": "ピッコマ",
    "id": 35
   },
   {
@@ -676,23 +682,6 @@
    "id": 36
   },
   {
-   "title": "おひ釣りさま",
-   "author": "とうじたつや",
-   "category": "store",
-   "store": "ピッコマ",
-   "freeVolumes": 4,
-   "totalVolumes": 16,
-   "allFree": false,
-   "completed": false,
-   "endDate": "2026-12-21",
-   "catch": "上条星羅、24歳、女子。OLとして働く彼女の趣味は、一人で“釣り”に出かけること。ルアーにエサ釣り、川に海…。彼女はいつ",
-   "tags": [],
-   "cover": "https://piccoma.kakaocdn.net/dn/bDryWH/dJMcaiFTzFB/Ff10xBqja0kE35wnNHTEjK/cover_x2",
-   "url": "https://piccoma.com/web/product/6677",
-   "source": "ピッコマ",
-   "id": 37
-  },
-  {
    "title": "ギルティサークル",
    "author": "原作/門馬司 漫画/山本やみー",
    "category": "publisher",
@@ -704,10 +693,10 @@
    "endDate": "2026-12-21",
    "catch": "快楽と戦慄のサークルサスペンス!!",
    "tags": [],
-   "cover": "https://mgpk-cdn.magazinepocket.com/static/titles/1367/title_grid_square_20210407120725033347ca5eb0e8e9d243021faa31f9da.png",
+   "cover": "https://mgpk-cdn.magazinepocket.com/static/titles/1367/banner_20210407120725aa24249055e4fd260b1dfe205494e7a6.png",
    "url": "https://pocket.shonenmagazine.com/title/01367",
    "source": "マガポケ",
-   "id": 38
+   "id": 37
   },
   {
    "title": "ドローイング 最強漫画家はお絵描きスキルで異世界無双する！",
@@ -724,41 +713,7 @@
    "cover": "https://piccoma.kakaocdn.net/dn/V87pE/dJMcagVylY0/FQFs8YtLrUbWn23CaoEwJ0/cover_x2",
    "url": "https://piccoma.com/web/product/86681",
    "source": "ピッコマ",
-   "id": 39
-  },
-  {
-   "title": "バキ外伝 烈海王は異世界転生しても一向にかまわんッッ",
-   "author": "陸井栄史 猪原賽 板垣恵介",
-   "category": "store",
-   "store": "ピッコマ",
-   "freeVolumes": 4,
-   "totalVolumes": 18,
-   "allFree": false,
-   "completed": false,
-   "endDate": "2026-12-21",
-   "catch": "格闘漫画の金字塔「刃牙」シリーズにおいて屈指の人気を誇る中国拳法の達人・烈海王。シリーズ第4部「刃牙道」にて、剣豪・宮本",
-   "tags": [],
-   "cover": "https://piccoma.kakaocdn.net/dn/dgQz8N/dJMb99WmpLd/2ZZZpHfITnuuW3x38pu5Lk/cover_x2",
-   "url": "https://piccoma.com/web/product/63714",
-   "source": "ピッコマ",
-   "id": 40
-  },
-  {
-   "title": "ババンババンバンバンパイア",
-   "author": "奥嶋ひろまさ",
-   "category": "store",
-   "store": "ピッコマ",
-   "freeVolumes": 3,
-   "totalVolumes": 15,
-   "allFree": false,
-   "completed": false,
-   "endDate": "2026-12-21",
-   "catch": "老舗銭湯で住み込みバイトをする蘭丸。彼の正体は齢450の吸血鬼。究極の味わいである「18歳童貞の血」を求め、銭湯の一人息",
-   "tags": [],
-   "cover": "https://piccoma.kakaocdn.net/dn/dowIdk/dJMcagVylYQ/0GBayJeZl9gXM6XMMtv6z1/cover_x2",
-   "url": "https://piccoma.com/web/product/90766",
-   "source": "ピッコマ",
-   "id": 41
+   "id": 38
   },
   {
    "title": "双子の妹に殺された姉、二度目の人生は初恋のイケおじ王弟にフルベットします！",
@@ -778,7 +733,7 @@
    "cover": "https://cache2-ebookjapan.akamaized.net/contents/thumb/s/A0100553952061.jpg?1796631337000",
    "url": "https://ebookjapan.yahoo.co.jp/stories/161664/",
    "source": "ebookjapan",
-   "id": 42
+   "id": 39
   },
   {
    "title": "弱虫ペダル",
@@ -795,7 +750,7 @@
    "cover": "https://piccoma.kakaocdn.net/dn/bURPSM/dJMcaiFTzF0/c78B2JH6fmMm49trsjUutK/cover_x2",
    "url": "https://piccoma.com/web/product/2131",
    "source": "ピッコマ",
-   "id": 43
+   "id": 40
   },
   {
    "title": "役立たずスキルで捨てられた令嬢が、本当の幸せをつかむまで（コミック）",
@@ -812,61 +767,58 @@
    "cover": "https://piccoma.kakaocdn.net/dn/buovuz/dJMcacFLMDT/HsTHv0mIpcYdnV0q8QRUB1/cover_x2",
    "url": "https://piccoma.com/web/product/185522",
    "source": "ピッコマ",
-   "id": 44
+   "id": 41
   },
   {
-   "title": "桃源暗鬼",
-   "author": "漆原侑来",
+   "title": "本好きの下剋上　第四部",
+   "author": "勝木光 香月美夜 椎名優",
    "category": "store",
-   "store": "ebookjapan",
-   "freeVolumes": 0,
-   "totalVolumes": null,
-   "freeEpisodes": 42,
+   "store": "ピッコマ",
+   "freeVolumes": 1,
+   "totalVolumes": 13,
    "allFree": false,
    "completed": false,
    "endDate": "2026-12-21",
-   "catch": "【無料試し読みあり ebookjapan】【最新刊】桃源暗鬼。無料本・試し読みあり！「お前は鬼の血を継いでいる……」　主",
-   "tags": [
-    "少年マンガ"
-   ],
-   "cover": "https://cache2-ebookjapan.akamaized.net/contents/thumb/s/C9100538648961.jpg?1791274837000",
-   "url": "https://ebookjapan.yahoo.co.jp/stories/114713/",
-   "source": "ebookjapan",
-   "id": 45
+   "catch": "続編「貴族院の自称図書委員」TVアニメ化決定！\r\nTVアニメ「領主の養女」各配信サイトにて絶賛配信中！\r\n\r\n【勝木光先",
+   "tags": [],
+   "cover": "https://piccoma.kakaocdn.net/dn/JkE2e/dJMcah09jTg/6Z7kpG2I3w27yde4Qu6xy0/cover_x2",
+   "url": "https://piccoma.com/web/product/59220",
+   "source": "ピッコマ",
+   "id": 42
   },
   {
-   "title": "蟻の王",
-   "author": "伊藤龍 塚脇永久",
+   "title": "身代わりで縁談に参加した愚妹の私、隣国の王子様に見初められました（コミック）",
+   "author": "菊海さら 日之影ソラ",
+   "category": "store",
+   "store": "ピッコマ",
+   "freeVolumes": 1,
+   "totalVolumes": 4,
+   "allFree": false,
+   "completed": false,
+   "endDate": "2026-12-21",
+   "catch": "聖女は一世代に一人だけ。そんな常識を覆したのが双子のヘスティアとアストレア。しかし奇跡を起こせるのは姉だけで妹のアストレ",
+   "tags": [],
+   "cover": "https://piccoma.kakaocdn.net/dn/bWjDU7/dJMb99WmpLr/SZHZ8vLoKJb0zIFao6NkCk/cover_x2",
+   "url": "https://piccoma.com/web/product/186354",
+   "source": "ピッコマ",
+   "id": 43
+  },
+  {
+   "title": "魔入りました！入間くん",
+   "author": "西修",
    "category": "store",
    "store": "ピッコマ",
    "freeVolumes": 5,
-   "totalVolumes": 22,
+   "totalVolumes": 51,
    "allFree": false,
    "completed": false,
    "endDate": "2026-12-21",
-   "catch": "日本の全てを牛耳る財閥の長・六道鬼三郎が死んだその瞬間、鬼三郎の隠し子である田舎ヤンキー・亜久里四郎の生活は一変!　ナイ",
+   "catch": "両親の私欲で悪魔に売られた不憫な少年・入間くん。孫のいない悪魔に溺愛されて悪魔の学校に通うことになり!? 悪魔たちと楽し",
    "tags": [],
-   "cover": "https://piccoma.kakaocdn.net/dn/fxmeM/dJMb99WmpLq/DAPteP2qf34PfhlKBj0x50/cover_x2",
-   "url": "https://piccoma.com/web/product/3569",
+   "cover": "https://piccoma.kakaocdn.net/dn/b544rQ/dJMcadjAyUp/idb9YBwG7ftRmGkBh21YeK/cover_x2",
+   "url": "https://piccoma.com/web/product/3077",
    "source": "ピッコマ",
-   "id": 46
-  },
-  {
-   "title": "魔入りました！入間くん if Episode of 魔フィア",
-   "author": "hiro者 西修",
-   "category": "store",
-   "store": "ピッコマ",
-   "freeVolumes": 2,
-   "totalVolumes": 9,
-   "allFree": false,
-   "completed": false,
-   "endDate": "2026-12-21",
-   "catch": "暴力や犯罪は当たり前の貧民街-スラム-で育った心優しい少年・イルマ。瀕死状態で倒れていた、マフィア組織【バビル】のドン・",
-   "tags": [],
-   "cover": "https://piccoma.kakaocdn.net/dn/b049VE/dJMcagmT1Q7/HfSKoKOwZyrhKSsuwDTQg0/cover_x2",
-   "url": "https://piccoma.com/web/product/154083",
-   "source": "ピッコマ",
-   "id": 47
+   "id": 44
   },
   {
    "title": "6年生としたいこと",
@@ -887,7 +839,7 @@
    "xAccount": "championcross",
    "freeEpisodes": 15,
    "source": "X告知",
-   "id": 48
+   "id": 45
   },
   {
    "title": "BEAST COMPLEX",
@@ -908,41 +860,7 @@
    "xAccount": "championcross",
    "freeEpisodes": 20,
    "source": "X告知",
-   "id": 49
-  },
-  {
-   "title": "SNSの怪物",
-   "author": "望月美乃",
-   "category": "store",
-   "store": "ピッコマ",
-   "freeVolumes": 2,
-   "totalVolumes": 8,
-   "allFree": false,
-   "completed": false,
-   "endDate": "2026-12-22",
-   "catch": "【コミックス限定企画〈特別対談：鈴木マサカズ×望月美乃〉ロング記事収録！おまけマンガ3ページ描き下ろしも！】とある女子中",
-   "tags": [],
-   "cover": "https://piccoma.kakaocdn.net/dn/KxMBP/dJMcag8ZRMj/mXe6IfiYhrgpFT6KhezKB0/cover_x2",
-   "url": "https://piccoma.com/web/product/126180",
-   "source": "ピッコマ",
-   "id": 50
-  },
-  {
-   "title": "あたらしい結婚生活",
-   "author": "本田優貴",
-   "category": "store",
-   "store": "ピッコマ",
-   "freeVolumes": 1,
-   "totalVolumes": 5,
-   "allFree": false,
-   "completed": true,
-   "endDate": "2026-12-22",
-   "catch": "結婚して５年間、愛里と義実は不妊治療を続けてきた。費やした額は800万円以上。だが、うまくいかなかった。「俺たちはよくや",
-   "tags": [],
-   "cover": "https://piccoma.kakaocdn.net/dn/JgKJP/btsEQSVsXhR/TBMvnEqX7veQ2WuDWFZXp0/cover_x2",
-   "url": "https://piccoma.com/web/product/68177",
-   "source": "ピッコマ",
-   "id": 51
+   "id": 46
   },
   {
    "title": "かわいい後輩に言わされたい",
@@ -963,7 +881,7 @@
    "xAccount": "championcross",
    "freeEpisodes": 58,
    "source": "X告知",
-   "id": 52
+   "id": 47
   },
   {
    "title": "ウシミツガオ",
@@ -984,7 +902,7 @@
    "xAccount": "championcross",
    "freeEpisodes": 7,
    "source": "X告知",
-   "id": 53
+   "id": 48
   },
   {
    "title": "シリアルキラーランド",
@@ -1005,7 +923,7 @@
    "xAccount": "championcross",
    "freeEpisodes": 62,
    "source": "X告知",
-   "id": 54
+   "id": 49
   },
   {
    "title": "タイカの理性",
@@ -1026,24 +944,7 @@
    "xAccount": "championcross",
    "freeEpisodes": 89,
    "source": "X告知",
-   "id": 55
-  },
-  {
-   "title": "デスゲームに巻き込まれた山本さん、気ままにゲームバランスを崩壊させる",
-   "author": "ぽち カモトタツヤ 久賀フーナ",
-   "category": "store",
-   "store": "ピッコマ",
-   "freeVolumes": 1,
-   "totalVolumes": 3,
-   "allFree": false,
-   "completed": false,
-   "endDate": "2026-12-22",
-   "catch": "「……これ、デスゲーム成立するの？」\r\n運営の暴走により、10万人規模のデスゲームと化したフルダイブRPG『Life i",
-   "tags": [],
-   "cover": "https://piccoma.kakaocdn.net/dn/blfzaH/dJMcai6NjL1/AK6RgqGxEmFjUvS3f5m13k/cover_x2",
-   "url": "https://piccoma.com/web/product/195518",
-   "source": "ピッコマ",
-   "id": 56
+   "id": 50
   },
   {
    "title": "ライブダンジョン！",
@@ -1060,7 +961,7 @@
    "cover": "https://piccoma.kakaocdn.net/dn/06WHH/dJMcafJf3mr/Cd8duqPoKFt8tbkYdmE2Yk/cover_x2",
    "url": "https://piccoma.com/web/product/12138",
    "source": "ピッコマ",
-   "id": 57
+   "id": 51
   },
   {
    "title": "呪解",
@@ -1081,24 +982,7 @@
    "xAccount": "championcross",
    "freeEpisodes": 13,
    "source": "X告知",
-   "id": 58
-  },
-  {
-   "title": "売国機関",
-   "author": "カルロ・ゼン 品佳直",
-   "category": "store",
-   "store": "ピッコマ",
-   "freeVolumes": 3,
-   "totalVolumes": 14,
-   "allFree": false,
-   "completed": false,
-   "endDate": "2026-12-22",
-   "catch": "チュファルテク合同共和国――。 戦争が終わった国家を舞台に、内なる暗闘が始まる。 “愛国者”の敵は、いつだって“愛国者”",
-   "tags": [],
-   "cover": "https://piccoma.kakaocdn.net/dn/csS3vf/dJMcadYSj9E/nkN9AL35ZKIKHd2KzQ3un0/cover_x2",
-   "url": "https://piccoma.com/web/product/45565",
-   "source": "ピッコマ",
-   "id": 59
+   "id": 52
   },
   {
    "title": "幼馴染のS級パーティーから追放された聖獣使い。万能支援魔法と仲間を増やして最強へ！",
@@ -1115,41 +999,58 @@
    "cover": "https://piccoma.kakaocdn.net/dn/BKnuQ/dJMcafJf3mp/rY2BlW0mevYP0MkSHZucO0/cover_x2",
    "url": "https://piccoma.com/web/product/82791",
    "source": "ピッコマ",
-   "id": 60
+   "id": 53
   },
   {
-   "title": "怪獣自衛隊",
-   "author": "井上淳哉",
+   "title": "悪役令息になんかなりません！　僕は兄様と幸せになります！",
+   "author": "tamura-k 松本テマリ",
    "category": "store",
    "store": "ピッコマ",
-   "freeVolumes": 7,
-   "totalVolumes": 25,
+   "freeVolumes": 2,
+   "totalVolumes": 7,
+   "allFree": false,
+   "completed": true,
+   "endDate": "2026-12-22",
+   "catch": "貴族の家に生まれながらも、両親に虐待され半死半生のところを伯父に助け出されたエドワード。まだ幼児の彼は、体調が回復してき",
+   "tags": [],
+   "cover": "https://piccoma.kakaocdn.net/dn/7rNih/dJMcafJf3mi/gbOxUpqQwDzOZ4pG0juAP0/cover_x2",
+   "url": "https://piccoma.com/web/product/138075",
+   "source": "ピッコマ",
+   "id": 54
+  },
+  {
+   "title": "教育虐待　―子供を壊す「教育熱心」な親たち",
+   "author": "石井光太 鈴木マサカズ ワダユウキ",
+   "category": "store",
+   "store": "ピッコマ",
+   "freeVolumes": 1,
+   "totalVolumes": 6,
    "allFree": false,
    "completed": false,
    "endDate": "2026-12-22",
-   "catch": "令和X年、海底地すべりによる大津波が太平洋で発生。しかしそれは、新たに始まる厄災の序章に過ぎなかった。怪獣は現れたが、ヒ",
+   "catch": "教育ジャーナリスト・石橋大地が代表を務める「エデュケーション企画」。ここでは教育関係のメディア企画などを行っており、教育",
    "tags": [],
-   "cover": "https://piccoma.kakaocdn.net/dn/zd9GY/dJMcajkxMIG/9za9dQTGyom4ILnaWa46o1/cover_x2",
-   "url": "https://piccoma.com/web/product/59922",
+   "cover": "https://piccoma.kakaocdn.net/dn/gLeOm/dJMcadYSj8J/qv2boKkaPx9BH1QWehLtrK/cover_x2",
+   "url": "https://piccoma.com/web/product/167909",
    "source": "ピッコマ",
-   "id": 61
+   "id": 55
   },
   {
-   "title": "死役所",
-   "author": "あずみきし",
+   "title": "杖と剣のウィストリア",
+   "author": "大森藤ノ 青井聖",
    "category": "store",
    "store": "ピッコマ",
-   "freeVolumes": 7,
-   "totalVolumes": 29,
+   "freeVolumes": 2,
+   "totalVolumes": 17,
    "allFree": false,
    "completed": false,
    "endDate": "2026-12-22",
-   "catch": "此岸と彼岸の境界に存在する、死役所。ここには、自殺、他殺、病死、事故死……すべての死者が訪れる。罪無き者は、天国へ。罪深",
+   "catch": "魔法至上主義世界の落ちこぼれ…魔力を持たぬの少年ウィル。　幼馴染のエルファリアと交わした約束を果たすため、魔導士の頂点「",
    "tags": [],
-   "cover": "https://piccoma.kakaocdn.net/dn/dV1EdZ/dJMcag8ZRL5/dCROiWI8q3h2Thau7PtfwK/cover_x2",
-   "url": "https://piccoma.com/web/product/1239",
+   "cover": "https://piccoma.kakaocdn.net/dn/tuRVw/dJMcag8ZRL0/5ujfI087hwVwKOYnEC1QG1/cover_x2",
+   "url": "https://piccoma.com/web/product/61140",
    "source": "ピッコマ",
-   "id": 62
+   "id": 56
   },
   {
    "title": "火喰鳥 羽州ぼろ鳶組",
@@ -1170,7 +1071,7 @@
    "xAccount": "championcross",
    "freeEpisodes": 63,
    "source": "X告知",
-   "id": 63
+   "id": 57
   },
   {
    "title": "異世界でスキルを解体したらチートな嫁が増殖しました",
@@ -1187,24 +1088,7 @@
    "cover": "https://piccoma.kakaocdn.net/dn/0UNvS/dJMcagOXm57/xrfhwsQBLp6xq3opyZ15n0/cover_x2",
    "url": "https://piccoma.com/web/product/12486",
    "source": "ピッコマ",
-   "id": 64
-  },
-  {
-   "title": "白竜",
-   "author": "天王寺大 渡辺みちお",
-   "category": "store",
-   "store": "ピッコマ",
-   "freeVolumes": 3,
-   "totalVolumes": 21,
-   "allFree": false,
-   "completed": true,
-   "endDate": "2026-12-22",
-   "catch": "小さな組織だった黒須組を大きくし、その才知と行動力で渋谷一帯のアンダーグラウンドを支配する男・白竜こと白川竜也。冷酷で手",
-   "tags": [],
-   "cover": "https://piccoma.kakaocdn.net/dn/JWTpV/btsP4xAflhn/f417RkQkBtEjp06AS1V660/cover_x2",
-   "url": "https://piccoma.com/web/product/324",
-   "source": "ピッコマ",
-   "id": 65
+   "id": 58
   },
   {
    "title": "私たちはカケちがっている",
@@ -1225,24 +1109,194 @@
    "xAccount": "championcross",
    "freeEpisodes": 23,
    "source": "X告知",
+   "id": 59
+  },
+  {
+   "title": "薫る花は凛と咲く",
+   "author": "三香見サカ",
+   "category": "store",
+   "store": "ピッコマ",
+   "freeVolumes": 2,
+   "totalVolumes": 25,
+   "allFree": false,
+   "completed": false,
+   "endDate": "2026-12-22",
+   "catch": "とある場所に、隣接するふたつの高校がある。バカが集まる底辺男子校・千鳥高校と、由緒正しきお嬢様校・桔梗女子。強面で物静か",
+   "tags": [],
+   "cover": "https://piccoma.kakaocdn.net/dn/bCSBE0/dJMcagOXm5S/auyfNQFyPIVGRHNf9HDitk/cover_x2",
+   "url": "https://piccoma.com/web/product/90793",
+   "source": "ピッコマ",
+   "id": 60
+  },
+  {
+   "title": "転生貴族、鑑定スキルで成り上がる　～弱小領地を受け継いだので、優秀な人材を増やしていたら、最強領地になってた～",
+   "author": "井上菜摘 未来人A ｊｉｍｍｙ",
+   "category": "store",
+   "store": "ピッコマ",
+   "freeVolumes": 3,
+   "totalVolumes": 22,
+   "allFree": false,
+   "completed": false,
+   "endDate": "2026-12-22",
+   "catch": "転生し、弱小貴族として異世界を生きることになったアルス・ローベント。現代同様、異世界でも体力・知力ともに平凡だったが、“",
+   "tags": [],
+   "cover": "https://piccoma.kakaocdn.net/dn/b8UxFD/dJMcahAa3dD/5BhGPmjWFDkZ2aOU6xJRfK/cover_x2",
+   "url": "https://piccoma.com/web/product/50712",
+   "source": "ピッコマ",
+   "id": 61
+  },
+  {
+   "title": "辺境の薬師、都でＳランク冒険者となる～英雄村の少年がチート薬で無自覚無双～",
+   "author": "ｋａｋａｏ 茨木野",
+   "category": "store",
+   "store": "ピッコマ",
+   "freeVolumes": 3,
+   "totalVolumes": 15,
+   "allFree": false,
+   "completed": false,
+   "endDate": "2026-12-22",
+   "catch": "田舎者の少年・リーフが最強の“調薬”スキルで成り上がる！　人生を変える出会いが都会にはいっぱい！！　無自覚無双な痛快“調",
+   "tags": [],
+   "cover": "https://piccoma.kakaocdn.net/dn/mVgBw/dJMcahfZFOb/FKvOvO3nrqYtOGI75aiKLk/cover_x2",
+   "url": "https://piccoma.com/web/product/154079",
+   "source": "ピッコマ",
+   "id": 62
+  },
+  {
+   "title": "魔女と傭兵",
+   "author": "宮木真人 超法規的かえる 叶世べんち",
+   "category": "store",
+   "store": "ピッコマ",
+   "freeVolumes": 3,
+   "totalVolumes": 10,
+   "allFree": false,
+   "completed": false,
+   "endDate": "2026-12-22",
+   "catch": "人間に命を狙われない場所を求める最凶の魔女シアーシャと、その護衛“双刃の傭兵”ジグ。二人は未知なる異大陸へと渡るが…!?",
+   "tags": [],
+   "cover": "https://piccoma.kakaocdn.net/dn/ckqivR/dJMcafJf3l5/LMd9iwY70SiKZVsxw5U9m0/cover_x2",
+   "url": "https://piccoma.com/web/product/162632",
+   "source": "ピッコマ",
+   "id": 63
+  },
+  {
+   "title": "だらしないです 堀田先生！",
+   "author": "なかだまお",
+   "category": "store",
+   "store": "ピッコマ",
+   "freeVolumes": 3,
+   "totalVolumes": 11,
+   "allFree": false,
+   "completed": false,
+   "endDate": "2026-12-23",
+   "catch": "ごくごく普通の高校生・栗林誠。家事代行のアルバイトの依頼先へ向かった先は、全校生徒の憧れの的、堀田留美子先生の家だった―",
+   "tags": [],
+   "cover": "https://piccoma.kakaocdn.net/dn/qWXZg/dJMcah77QCI/wzj4CMImiTb9txh4ORjS91/cover_x2",
+   "url": "https://piccoma.com/web/product/119286",
+   "source": "ピッコマ",
+   "id": 64
+  },
+  {
+   "title": "ふかふかダンジョン攻略記～俺の異世界転生冒険譚～",
+   "author": "KAKERU",
+   "category": "store",
+   "store": "ピッコマ",
+   "freeVolumes": 3,
+   "totalVolumes": 21,
+   "allFree": false,
+   "completed": false,
+   "endDate": "2026-12-23",
+   "catch": "全冒険者、必読。　複数の国家と軍でも攻略しきれぬ最強最悪の超巨大ダンジョン「深き不可知の迷宮」（通称・ふかふかダンジョン",
+   "tags": [],
+   "cover": "https://piccoma.kakaocdn.net/dn/RfymG/dJMcab7NNqk/FlyAPIfgwwKITAvN8sLXok/cover_x2",
+   "url": "https://piccoma.com/web/product/26221",
+   "source": "ピッコマ",
+   "id": 65
+  },
+  {
+   "title": "嘘つきな初恋～王子様はドSホスト～",
+   "author": "鈴井アラタ",
+   "category": "store",
+   "store": "ピッコマ",
+   "freeVolumes": 4,
+   "totalVolumes": 10,
+   "allFree": false,
+   "completed": false,
+   "endDate": "2026-12-23",
+   "catch": "秘密を知った純情ＪＫの、ヤバ恋スタート！\n\nいじわるなのに…甘くて拒めない――\nまじめでやさしい男子高校生・上條（かみじ",
+   "tags": [],
+   "cover": "https://piccoma.kakaocdn.net/dn/cMWNip/dJMcagVzT4D/rjmVMWkLKJGlDxeH1N8yE0/cover_x2",
+   "url": "https://piccoma.com/web/product/5116",
+   "source": "ピッコマ",
    "id": 66
   },
   {
-   "title": "めざせ豪華客船!!　～船召喚スキルで異世界リッチライフを手に入れろ～",
-   "author": "たむたむ ザザロン亞南",
+   "title": "嫌われ令嬢の老メイド 最果ての地の交流追憶",
+   "author": "えむけい",
+   "category": "store",
+   "store": "ピッコマ",
+   "freeVolumes": 2,
+   "totalVolumes": 19,
+   "allFree": false,
+   "completed": false,
+   "endDate": "2026-12-23",
+   "catch": "泣いているあなたを抱きしめることも、ずっとそばに居続けることも許されないけれど――…。\r\n「いつか私がメイドを辞めるとき",
+   "tags": [],
+   "cover": "https://piccoma.kakaocdn.net/dn/vcR9E/dJMcaa81JYb/JYg9b2K8XgmMXui1OX8Ch1/cover_x2",
+   "url": "https://piccoma.com/web/product/181656",
+   "source": "ピッコマ",
+   "id": 67
+  },
+  {
+   "title": "異世界きまぐれぶらり旅 ～奴隷ハーレムを添えて～",
+   "author": "さとうねこ 真鍋譲治",
    "category": "store",
    "store": "ピッコマ",
    "freeVolumes": 1,
-   "totalVolumes": 8,
+   "totalVolumes": 33,
    "allFree": false,
    "completed": false,
-   "endDate": "2026-12-24",
-   "catch": "ある日突然、異世界に迷い込んでしまった平凡な大学生・豊海航。途方に暮れていた航は、自分が「船召喚スキル」を持っていること",
+   "endDate": "2026-12-23",
+   "catch": "元ニートの主人公・ヨーヨーは謎の存在に誘われ、異世界へ転移することに。その異世界は「ジョブ」「スキル」が存在し、魔物も多",
    "tags": [],
-   "cover": "https://piccoma.kakaocdn.net/dn/bhXQaL/dJMcahmDukh/1g85MEdtscYlarS7oxK701/cover_x2",
-   "url": "https://piccoma.com/web/product/65197",
+   "cover": "https://piccoma.kakaocdn.net/dn/ncOVs/dJMcaiTtHk3/KAjypXkknmiXpxw8kwQ3ck/cover_x2",
+   "url": "https://piccoma.com/web/product/141218",
    "source": "ピッコマ",
-   "id": 67
+   "id": 68
+  },
+  {
+   "title": "腐男子召喚～異世界で神獣にハメられました～",
+   "author": "藤咲もえ",
+   "category": "store",
+   "store": "ピッコマ",
+   "freeVolumes": 3,
+   "totalVolumes": 14,
+   "allFree": false,
+   "completed": false,
+   "endDate": "2026-12-23",
+   "catch": "腐男子なのにイケメンに溺愛されて困ってます!?\r\n\r\n筋金入りの腐男子・合津原琴音はトラックと衝突し、\r\n気がつくと異世",
+   "tags": [],
+   "cover": "https://piccoma.kakaocdn.net/dn/cJxFUA/dJMcahUiTk2/iU3g2jfurWsplSpJOWjakk/cover_x2",
+   "url": "https://piccoma.com/web/product/44791",
+   "source": "ピッコマ",
+   "id": 69
+  },
+  {
+   "title": "転生した私は幼い女伯爵",
+   "author": "初野ふみの もーりんもも 呱々唄七つ",
+   "category": "store",
+   "store": "ピッコマ",
+   "freeVolumes": 1,
+   "totalVolumes": 3,
+   "allFree": false,
+   "completed": true,
+   "endDate": "2026-12-23",
+   "catch": "ひょんなことから前世がアラサーＯＬだったことを思い出したマルティーヌは、\r\n父の死をきっかけに伯爵家の当主となることに。",
+   "tags": [],
+   "cover": "https://piccoma.kakaocdn.net/dn/bfo0iN/dJMcab7NNqL/m999zRqyi0lYPfTK9Ffkv1/cover_x2",
+   "url": "https://piccoma.com/web/product/197291",
+   "source": "ピッコマ",
+   "id": 70
   },
   {
    "title": "勇者の母ですが、魔王軍の幹部になりました。",
@@ -1262,44 +1316,27 @@
    "cover": "https://cache2-ebookjapan.akamaized.net/contents/thumb/s/H2100552072261.jpg?1795768177000",
    "url": "https://ebookjapan.yahoo.co.jp/stories/148949/",
    "source": "ebookjapan",
-   "id": 68
+   "id": 71
   },
   {
-   "title": "王宮侍女アンナの日常",
-   "author": "腹黒兎",
+   "title": "出来損ない令嬢に転生したギャルが見返すために努力した結果、溺愛されてますけど何か文句ある？",
+   "author": "ユーキ棗",
    "category": "store",
    "store": "ebookjapan",
    "freeVolumes": 0,
    "totalVolumes": null,
-   "freeEpisodes": 10,
+   "freeEpisodes": 11,
    "allFree": false,
    "completed": false,
-   "endDate": "2026-12-25",
-   "catch": "【無料試し読みあり ebookjapan】【最新刊】王宮侍女アンナの日常。無料本・試し読みあり！かつて『真実の愛』が蔓延",
+   "endDate": "2026-12-26",
+   "catch": "【無料試し読みあり ebookjapan】【最新刊】出来損ない令嬢に転生したギャルが見返すために努力した結果、溺愛されて",
    "tags": [
     "女性マンガ"
    ],
-   "cover": "https://cache2-ebookjapan.akamaized.net/contents/thumb/s/J6100552315661.jpg?1796287278000",
-   "url": "https://ebookjapan.yahoo.co.jp/stories/154289/",
+   "cover": "https://cache2-ebookjapan.akamaized.net/contents/thumb/s/R7100547923461.jpg?1795683725000",
+   "url": "https://ebookjapan.yahoo.co.jp/stories/154266/",
    "source": "ebookjapan",
-   "id": 69
-  },
-  {
-   "title": "没落令嬢のお気に召すまま　～婚約破棄されたので宝石鑑定士として独立します～（コミック）",
-   "author": "四葉夕卜 藤実なんな 永倉早",
-   "category": "store",
-   "store": "ピッコマ",
-   "freeVolumes": 1,
-   "totalVolumes": 4,
-   "allFree": false,
-   "completed": false,
-   "endDate": "2026-12-27",
-   "catch": "生まれつき魔力がなく、憧れの魔宝石鑑定士になれずにいる貴族令嬢のオードリー。唯一の味方だった父は他界し、勤める魔宝石商会",
-   "tags": [],
-   "cover": "https://piccoma.kakaocdn.net/dn/becpJ9/dJMcah75wpx/xSpiiBIoPgCuaIkBdBkkG1/cover_x2",
-   "url": "https://piccoma.com/web/product/176966",
-   "source": "ピッコマ",
-   "id": 70
+   "id": 72
   },
   {
    "title": "異世界転移したのでチートを生かして魔法剣士やることにする",
@@ -1316,43 +1353,6 @@
    "cover": "https://piccoma.kakaocdn.net/dn/2QSEl/dJMcaauic8N/8c7F6zRtUGFOcPPKoHdhT0/cover_x2",
    "url": "https://piccoma.com/web/product/43507",
    "source": "ピッコマ",
-   "id": 71
-  },
-  {
-   "title": "皇帝陛下のお世話係～女官暮らしが幸せすぎて後宮から出られません～（コミック）",
-   "author": "柊一葉 硝音あや 吉村悠希",
-   "category": "store",
-   "store": "ピッコマ",
-   "freeVolumes": 1,
-   "totalVolumes": 9,
-   "allFree": false,
-   "completed": false,
-   "endDate": "2026-12-27",
-   "catch": "右丞相の娘である凜風（リンファ）は、五歳の皇帝の妃を選ぶ儀式に参加する。しかし、子守りと二胡の腕が最高位執政官・蒼蓮（ソ",
-   "tags": [],
-   "cover": "https://piccoma.kakaocdn.net/dn/jQ5xR/dJMcafvwVZj/9fphu5hs1x98psCyzG6YPk/cover_x2",
-   "url": "https://piccoma.com/web/product/97334",
-   "source": "ピッコマ",
-   "id": 72
-  },
-  {
-   "title": "役立たずスキル【ログインボーナス】で捨てられた令嬢が、本当の幸せをつかむまで",
-   "author": "あまみやなぐ子",
-   "category": "store",
-   "store": "ebookjapan",
-   "freeVolumes": 0,
-   "totalVolumes": null,
-   "freeEpisodes": 12,
-   "allFree": false,
-   "completed": false,
-   "endDate": "2026-12-28",
-   "catch": "【無料試し読みあり ebookjapan】【最新刊】役立たずスキル【ログインボーナス】で捨てられた令嬢が、本当の幸せをつ",
-   "tags": [
-    "女性マンガ"
-   ],
-   "cover": "https://cache2-ebookjapan.akamaized.net/contents/thumb/s/D6100554312561.jpg?1796631405000",
-   "url": "https://ebookjapan.yahoo.co.jp/stories/157750/",
-   "source": "ebookjapan",
    "id": 73
   },
   {
@@ -1453,23 +1453,6 @@
    "id": 78
   },
   {
-   "title": "黒猫の剣士～ブラックなパーティを辞めたらS級冒険者にスカウトされました。今さら「戻ってきて」と言われても「もう遅い」です～",
-   "author": "妹尾尻尾 そら蒼 石田あきら",
-   "category": "store",
-   "store": "ピッコマ",
-   "freeVolumes": 2,
-   "totalVolumes": 11,
-   "allFree": false,
-   "completed": true,
-   "endDate": "2026-12-31",
-   "catch": "無能扱い→実は最強の冒険者！　魔力値が限りなく0に近い1、冒険者ランク最低の「F」。なんとか拾ってもらったパーティの前衛",
-   "tags": [],
-   "cover": "https://piccoma.kakaocdn.net/dn/kub1a/btsNGTTYUNM/BbNIzuaMwPoQWMjH66Rfq1/cover_x2",
-   "url": "https://piccoma.com/web/product/93577",
-   "source": "ピッコマ",
-   "id": 79
-  },
-  {
    "title": "死に戻りの魔法学校生活を、元恋人とプロローグから",
    "author": "白川蟻ん",
    "category": "store",
@@ -1487,24 +1470,7 @@
    "cover": "https://cache2-ebookjapan.akamaized.net/contents/thumb/s/P4100552893961.jpg?1796287087000",
    "url": "https://ebookjapan.yahoo.co.jp/stories/125919/",
    "source": "ebookjapan",
-   "id": 80
-  },
-  {
-   "title": "ホタルの嫁入り",
-   "author": "橘オレコ",
-   "category": "store",
-   "store": "ピッコマ",
-   "freeVolumes": 4,
-   "totalVolumes": 14,
-   "allFree": false,
-   "completed": true,
-   "endDate": "2027-01-03",
-   "catch": "愛が重い殺し屋×華族令嬢…命がけ結婚物語\r\n\r\n時は明治。\r\n家名にも美貌にも恵まれるも、余命わずかと言われている伯爵令",
-   "tags": [],
-   "cover": "https://piccoma.kakaocdn.net/dn/dlqZcZ/dJMcafV8zHh/9mzLf5OiLM0bFKKbe7USpk/cover_x2",
-   "url": "https://piccoma.com/web/product/141347",
-   "source": "ピッコマ",
-   "id": 81
+   "id": 79
   },
   {
    "title": "ベル・プペーのスパダリ婚約～「好みじゃない」と言われた人形姫、我慢をやめたら皇子がデレデレになった。実に愛い！～",
@@ -1524,7 +1490,24 @@
    "cover": "https://cache2-ebookjapan.akamaized.net/contents/thumb/s/Q9100553048461.jpg?1796373929000",
    "url": "https://ebookjapan.yahoo.co.jp/stories/156298/",
    "source": "ebookjapan",
-   "id": 82
+   "id": 80
+  },
+  {
+   "title": "穏やか貴族の休暇のすすめ。@COMIC",
+   "author": "百地 岬 さんど 8KEY",
+   "category": "store",
+   "store": "ピッコマ",
+   "freeVolumes": 3,
+   "totalVolumes": 16,
+   "allFree": false,
+   "completed": false,
+   "endDate": "2027-01-07",
+   "catch": "2026年1月7日からテレ東・ＢＳテレ東・AT-XほかにてTVアニメ放送開始！\r\nテレ東 １月7日から毎週水曜 深夜24",
+   "tags": [],
+   "cover": "https://piccoma.kakaocdn.net/dn/8TkmF/dJMcah09jSH/IbD30kGDDg1vMMjKb85AX0/cover_x2",
+   "url": "https://piccoma.com/web/product/11031",
+   "source": "ピッコマ",
+   "id": 81
   },
   {
    "title": "辺境モブ貴族のウチに嫁いできた悪役令嬢が、めちゃくちゃできる良い嫁なんだが？",
@@ -1544,27 +1527,7 @@
    "cover": "https://cache2-ebookjapan.akamaized.net/contents/thumb/s/B0100554056961.jpg?1796718495000",
    "url": "https://ebookjapan.yahoo.co.jp/stories/153134/",
    "source": "ebookjapan",
-   "id": 83
-  },
-  {
-   "title": "悪役令嬢に転生したはずが、主人公よりも溺愛されてるみたいです【分冊版】",
-   "author": "菜々",
-   "category": "store",
-   "store": "ebookjapan",
-   "freeVolumes": 0,
-   "totalVolumes": null,
-   "freeEpisodes": 15,
-   "allFree": false,
-   "completed": false,
-   "endDate": "2027-01-10",
-   "catch": "【無料試し読みあり ebookjapan】【最新刊】悪役令嬢に転生したはずが、主人公よりも溺愛されてるみたいです【分冊版",
-   "tags": [
-    "女性マンガ"
-   ],
-   "cover": "https://cache2-ebookjapan.akamaized.net/contents/thumb/s/R7100553126161.jpg?1796287214000",
-   "url": "https://ebookjapan.yahoo.co.jp/stories/126069/",
-   "source": "ebookjapan",
-   "id": 84
+   "id": 82
   },
   {
    "title": "神の手違いで死んだらチートガン積みで異世界に放り込まれました",
@@ -1584,7 +1547,7 @@
    "cover": "https://cache2-ebookjapan.akamaized.net/contents/thumb/s/J1100541861561.jpg?1795163893000",
    "url": "https://ebookjapan.yahoo.co.jp/stories/120273/",
    "source": "ebookjapan",
-   "id": 85
+   "id": 83
   },
   {
    "title": "凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録",
@@ -1601,7 +1564,7 @@
    "cover": "https://piccoma.kakaocdn.net/dn/zCBYC/dJMcaauic8Q/JbD6How1Rk7xt4F8BT9gz1/cover_x2",
    "url": "https://piccoma.com/web/product/136181",
    "source": "ピッコマ",
-   "id": 86
+   "id": 84
   }
  ]
 }
