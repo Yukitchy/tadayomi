@@ -1,0 +1,198 @@
+{
+ "run": "2026-12-19T07:00:07+09:00",
+ "sources": {
+  "ebookjapan": {
+   "ok": true,
+   "count": 23
+  },
+  "ピッコマ": {
+   "ok": true,
+   "count": 40
+  },
+  "マガポケ": {
+   "ok": true,
+   "count": 5
+  },
+  "X告知": {
+   "ok": true,
+   "count": 26,
+   "failed": {},
+   "kept_from_previous": 0,
+   "items": [
+    [
+     "チャンピオンクロス",
+     "BEASTARS",
+     "site",
+     "https://x.com/championcross/status/2133842461713674550"
+    ],
+    [
+     "チャンピオンクロス",
+     "SANDA",
+     "site",
+     "https://x.com/championcross/status/2133834904416780759"
+    ],
+    [
+     "チャンピオンクロス",
+     "友死日~大谷吉継と石田三成、血契りの果て~",
+     "site",
+     "https://x.com/championcross/status/2133827346167681156"
+    ],
+    [
+     "チャンピオンクロス",
+     "おとぎの国のデスマシーン",
+     "site",
+     "https://x.com/championcross/status/2133796960247148788"
+    ],
+    [
+     "チャンピオンクロス",
+     "はるかリセット",
+     "site",
+     "https://x.com/championcross/status/2133789529450377454"
+    ],
+    [
+     "チャンピオンクロス",
+     "織津江大志の異世界クリ娘サバイバル日誌",
+     "site",
+     "https://x.com/championcross/status/2133781932953522242"
+    ],
+    [
+     "チャンピオンクロス",
+     "科学的に存在しうるクリーチャー娘の観察日誌",
+     "site",
+     "https://x.com/championcross/status/2133774420107772154"
+    ],
+    [
+     "チャンピオンクロス",
+     "メゾンプアナの7人の食卓",
+     "site",
+     "https://x.com/championcross/status/2133766756485186036"
+    ],
+    [
+     "チャンピオンクロス",
+     "絢爛たるグランドセーヌ",
+     "site",
+     "https://x.com/championcross/status/2133759185930027159"
+    ],
+    [
+     "チャンピオンクロス",
+     "妻か死か~敗戦国の女たち~",
+     "site",
+     "https://x.com/championcross/status/2133751605841555700"
+    ],
+    [
+     "チャンピオンクロス",
+     "轟大丸の奇怪体験談",
+     "site",
+     "https://x.com/championcross/status/2133751603811295600"
+    ],
+    [
+     "チャンピオンクロス",
+     "あたしにオテロを踊らせてごらん",
+     "site",
+     "https://x.com/championcross/status/2133064820077244681"
+    ],
+    [
+     "チャンピオンクロス",
+     "酒と恋には酔って然るべき",
+     "site",
+     "https://x.com/championcross/status/2133057179502407698"
+    ],
+    [
+     "少年ジャンプ＋",
+     "憂国のモリアーティ",
+     "x",
+     "https://x.com/shonenjump_plus/status/2133879967515918606"
+    ],
+    [
+     "少年ジャンプ＋",
+     "テラフォーマーズ",
+     "x",
+     "https://x.com/shonenjump_plus/status/2133517580338151892"
+    ],
+    [
+     "少年ジャンプ＋",
+     "君のことが大大大大大好きな100人の彼女",
+     "x",
+     "https://x.com/shonenjump_plus/status/2133517572205142439"
+    ],
+    [
+     "少年ジャンプ＋",
+     "転生ゴブリンだけど質問ある?",
+     "x",
+     "https://x.com/shonenjump_plus/status/2133487363040932055"
+    ],
+    [
+     "ゼブラック",
+     "クラス召喚に巻き込まれた教師、外れスキルで機械少女を修理する【連載版】",
+     "x",
+     "https://x.com/zebrack_comic/status/2133883517117612129"
+    ],
+    [
+     "ゼブラック",
+     "バキ",
+     "x",
+     "https://x.com/zebrack_comic/status/2133838199768412304"
+    ],
+    [
+     "ゼブラック",
+     "異世界クラフトぐらし ~自由気ままな生産職のほのぼのスローライフ~",
+     "x",
+     "https://x.com/zebrack_comic/status/2133762695040319580"
+    ],
+    [
+     "ゼブラック",
+     "俺の死亡フラグが留まるところを知らない",
+     "x",
+     "https://x.com/zebrack_comic/status/2133716891151814705"
+    ],
+    [
+     "ゼブラック",
+     "史上最強の弟子ケンイチ",
+     "x",
+     "https://x.com/zebrack_comic/status/2133475301430841762"
+    ],
+    [
+     "ゼブラック",
+     "ブラッククローバー",
+     "x",
+     "https://x.com/zebrack_comic/status/2133158215978557864"
+    ],
+    [
+     "ゼブラック",
+     "悪祓士のキヨシくん",
+     "x",
+     "https://x.com/zebrack_comic/status/2132433959736987857"
+    ],
+    [
+     "ゼブラック",
+     "ブラックナイトパレード",
+     "x",
+     "https://x.com/zebrack_comic/status/2132313158882885819"
+    ],
+    [
+     "マンガワン",
+     "ミハルの戦場",
+     "x",
+     "https://x.com/MangaONE_jp/status/2133577972871258354"
+    ]
+   ]
+  },
+  "manual": {
+   "ok": true,
+   "count": 0
+  }
+ },
+ "not_covered": {
+  "Kindle": "amazon.co.jp は自動取得に対しロボット確認ページ（1.4KB）を返す。公式APIはアソシエイト審査が前提",
+  "BOOK☆WALKER": "/free/ に作品は並ぶが終了日がHTMLに無い。キャンペーン一覧URLは404",
+  "コミックシーモア": "/freecontents/ のHTMLに終了日が無い（作品ごとの期限は取得できず）",
+  "LINEマンガ": "ページ本体がJavaScriptで描画され、HTMLにキャンペーン期限が無い",
+  "少年ジャンプ＋": "トップ・作品ページに無料期間の構造化された記載が無い。完結記念などは manual.json で手動追加",
+  "ヤンマガWeb": "トップに巻無料の告知はあるが終了日の記載が無い",
+  "サンデーうぇぶり": "トップに期間限定無料の告知が無い（取得時点）",
+  "ヤンチャンWeb": "ynjn.jp / yanchan.jp が接続を返さない（取得時点）"
+ },
+ "total": 89,
+ "allFree": 0,
+ "written": true
+}
