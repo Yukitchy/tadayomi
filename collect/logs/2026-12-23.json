@@ -1,0 +1,174 @@
+{
+ "run": "2026-12-23T07:00:05+09:00",
+ "sources": {
+  "ebookjapan": {
+   "ok": true,
+   "count": 26
+  },
+  "ピッコマ": {
+   "ok": true,
+   "count": 40
+  },
+  "マガポケ": {
+   "ok": true,
+   "count": 4
+  },
+  "X告知": {
+   "ok": true,
+   "count": 22,
+   "failed": {},
+   "kept_from_previous": 0,
+   "items": [
+    [
+     "チャンピオンクロス",
+     "加賀谷次長、狙われてます!",
+     "site",
+     "https://x.com/championcross/status/2135216520087122406"
+    ],
+    [
+     "チャンピオンクロス",
+     "しあわせは食べて寝て待て",
+     "site",
+     "https://x.com/championcross/status/2135208897744916606"
+    ],
+    [
+     "チャンピオンクロス",
+     "シグルイ",
+     "site",
+     "https://x.com/championcross/status/2134846384318669074"
+    ],
+    [
+     "チャンピオンクロス",
+     "ぼんくら陰陽師の鬼嫁",
+     "site",
+     "https://x.com/championcross/status/2134484101478469875"
+    ],
+    [
+     "少年ジャンプ＋",
+     "SAKAMOTO DAYS",
+     "x",
+     "https://x.com/shonenjump_plus/status/2134974669056860209"
+    ],
+    [
+     "少年ジャンプ＋",
+     "僕のヒーローアカデミア",
+     "x",
+     "https://x.com/shonenjump_plus/status/2134974666125226481"
+    ],
+    [
+     "少年ジャンプ＋",
+     "BLEACH",
+     "x",
+     "https://x.com/shonenjump_plus/status/2134967137756185002"
+    ],
+    [
+     "少年ジャンプ＋",
+     "呪術廻戦",
+     "x",
+     "https://x.com/shonenjump_plus/status/2134967115631526071"
+    ],
+    [
+     "少年ジャンプ＋",
+     "ファイアパンチ",
+     "x",
+     "https://x.com/shonenjump_plus/status/2134959567620759572"
+    ],
+    [
+     "少年ジャンプ＋",
+     "ブラッククローバー",
+     "x",
+     "https://x.com/shonenjump_plus/status/2134936919893295591"
+    ],
+    [
+     "少年ジャンプ＋",
+     "ONE PIECE",
+     "x",
+     "https://x.com/shonenjump_plus/status/2134612279970992427"
+    ],
+    [
+     "少年ジャンプ＋",
+     "ダークギャザリング",
+     "x",
+     "https://x.com/shonenjump_plus/status/2134612276133220665"
+    ],
+    [
+     "少年ジャンプ＋",
+     "ハイキュー!!",
+     "x",
+     "https://x.com/shonenjump_plus/status/2134604727279063328"
+    ],
+    [
+     "少年ジャンプ＋",
+     "鬼滅の刃",
+     "x",
+     "https://x.com/shonenjump_plus/status/2134604727216185420"
+    ],
+    [
+     "ゼブラック",
+     "元最強勇者の再就職",
+     "x",
+     "https://x.com/zebrack_comic/status/2134562479833481609"
+    ],
+    [
+     "ゼブラック",
+     "妻が完璧すぎるので、ちょっと乱していいですか?",
+     "x",
+     "https://x.com/zebrack_comic/status/2134305778878304313"
+    ],
+    [
+     "ゼブラック",
+     "しょせん他人事ですから ~とある弁護士の本音の仕事~",
+     "x",
+     "https://x.com/zebrack_comic/status/2134245895982215260"
+    ],
+    [
+     "ゼブラック",
+     "無職転生 〜異世界行ったら本気だす〜",
+     "x",
+     "https://x.com/zebrack_comic/status/2134200579597778983"
+    ],
+    [
+     "ゼブラック",
+     "クラス召喚に巻き込まれた教師、外れスキルで機械少女を修理する【連載版】",
+     "x",
+     "https://x.com/zebrack_comic/status/2133883517117612129"
+    ],
+    [
+     "ゼブラック",
+     "バキ",
+     "x",
+     "https://x.com/zebrack_comic/status/2133838199768412304"
+    ],
+    [
+     "ゼブラック",
+     "異世界クラフトぐらし ~自由気ままな生産職のほのぼのスローライフ~",
+     "x",
+     "https://x.com/zebrack_comic/status/2133762695040319580"
+    ],
+    [
+     "ゼブラック",
+     "俺の死亡フラグが留まるところを知らない",
+     "x",
+     "https://x.com/zebrack_comic/status/2133716891151814705"
+    ]
+   ]
+  },
+  "manual": {
+   "ok": true,
+   "count": 0
+  }
+ },
+ "not_covered": {
+  "Kindle": "amazon.co.jp は自動取得に対しロボット確認ページ（1.4KB）を返す。公式APIはアソシエイト審査が前提",
+  "BOOK☆WALKER": "/free/ に作品は並ぶが終了日がHTMLに無い。キャンペーン一覧URLは404",
+  "コミックシーモア": "/freecontents/ のHTMLに終了日が無い（作品ごとの期限は取得できず）",
+  "LINEマンガ": "ページ本体がJavaScriptで描画され、HTMLにキャンペーン期限が無い",
+  "少年ジャンプ＋": "トップ・作品ページに無料期間の構造化された記載が無い。完結記念などは manual.json で手動追加",
+  "ヤンマガWeb": "トップに巻無料の告知はあるが終了日の記載が無い",
+  "サンデーうぇぶり": "トップに期間限定無料の告知が無い（取得時点）",
+  "ヤンチャンWeb": "ynjn.jp / yanchan.jp が接続を返さない（取得時点）"
+ },
+ "total": 86,
+ "allFree": 0,
+ "written": true
+}
