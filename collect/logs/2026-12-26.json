@@ -1,0 +1,144 @@
+{
+ "run": "2026-12-26T07:00:28+09:00",
+ "sources": {
+  "ebookjapan": {
+   "ok": true,
+   "count": 29
+  },
+  "ピッコマ": {
+   "ok": true,
+   "count": 41
+  },
+  "マガポケ": {
+   "ok": true,
+   "count": 7
+  },
+  "X告知": {
+   "ok": true,
+   "count": 17,
+   "failed": {},
+   "kept_from_previous": 0,
+   "items": [
+    [
+     "チャンピオンクロス",
+     "凪のお暇",
+     "site",
+     "https://x.com/championcross/status/2136387846046884157"
+    ],
+    [
+     "チャンピオンクロス",
+     "百魔の主 異世界で魔王チートは最強かもしれません",
+     "site",
+     "https://x.com/championcross/status/2135956201577800110"
+    ],
+    [
+     "チャンピオンクロス",
+     "(元)勇者と(次期)魔王の、魔王城までの歩き方",
+     "site",
+     "https://x.com/championcross/status/2135948640812204238"
+    ],
+    [
+     "チャンピオンクロス",
+     "アマノジャクな除霊稼業",
+     "site",
+     "https://x.com/championcross/status/2135941171453034658"
+    ],
+    [
+     "チャンピオンクロス",
+     "禁獄の花嫁-呪われ少女は陰陽師様に寵愛される-",
+     "site",
+     "https://x.com/championcross/status/2135933720473309257"
+    ],
+    [
+     "チャンピオンクロス",
+     "加賀谷次長、狙われてます!",
+     "site",
+     "https://x.com/championcross/status/2135216520087122406"
+    ],
+    [
+     "チャンピオンクロス",
+     "しあわせは食べて寝て待て",
+     "site",
+     "https://x.com/championcross/status/2135208897744916606"
+    ],
+    [
+     "少年ジャンプ＋",
+     "黒子のバスケ",
+     "x",
+     "https://x.com/shonenjump_plus/status/2135691905304551433"
+    ],
+    [
+     "ヤンジャン＋",
+     "ワンダラスト",
+     "x",
+     "https://x.com/ynjn_jp/status/2136371422507434032"
+    ],
+    [
+     "コミックDAYS",
+     "彼岸島",
+     "x",
+     "https://x.com/comicdays_team/status/2136114676542919003"
+    ],
+    [
+     "ゼブラック",
+     "才女のお世話",
+     "x",
+     "https://x.com/zebrack_comic/status/2136480093249925482"
+    ],
+    [
+     "ゼブラック",
+     "生贄家族",
+     "x",
+     "https://x.com/zebrack_comic/status/2136419453386784969"
+    ],
+    [
+     "ゼブラック",
+     "MAJOR",
+     "x",
+     "https://x.com/zebrack_comic/status/2136374162172330476"
+    ],
+    [
+     "ゼブラック",
+     "俺だけ最強超越者 ~全世界のチート師匠に認められた~",
+     "x",
+     "https://x.com/zebrack_comic/status/2136298689031479577"
+    ],
+    [
+     "ゼブラック",
+     "冒険家になろう!~スキルボードでダンジョン攻略~",
+     "x",
+     "https://x.com/zebrack_comic/status/2136117482629009783"
+    ],
+    [
+     "ゼブラック",
+     "魔男のイチ",
+     "x",
+     "https://x.com/zebrack_comic/status/2135695183966859609"
+    ],
+    [
+     "ゼブラック",
+     "BORUTO-ボルト- -NARUTO NEXT GENERATIONS-",
+     "x",
+     "https://x.com/zebrack_comic/status/2135649889912811628"
+    ]
+   ]
+  },
+  "manual": {
+   "ok": true,
+   "count": 0
+  }
+ },
+ "not_covered": {
+  "Kindle": "amazon.co.jp は自動取得に対しロボット確認ページ（1.4KB）を返す。公式APIはアソシエイト審査が前提",
+  "BOOK☆WALKER": "/free/ に作品は並ぶが終了日がHTMLに無い。キャンペーン一覧URLは404",
+  "コミックシーモア": "/freecontents/ のHTMLに終了日が無い（作品ごとの期限は取得できず）",
+  "LINEマンガ": "ページ本体がJavaScriptで描画され、HTMLにキャンペーン期限が無い",
+  "少年ジャンプ＋": "トップ・作品ページに無料期間の構造化された記載が無い。完結記念などは manual.json で手動追加",
+  "ヤンマガWeb": "トップに巻無料の告知はあるが終了日の記載が無い",
+  "サンデーうぇぶり": "トップに期間限定無料の告知が無い（取得時点）",
+  "ヤンチャンWeb": "ynjn.jp / yanchan.jp が接続を返さない（取得時点）"
+ },
+ "total": 90,
+ "allFree": 1,
+ "written": true
+}
